@@ -1,0 +1,10 @@
+{
+  "name": "evian-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio profesional de Evian Fernández Cabrera",
+  "scripts": {
+    "dev": "python -m http.server 5500",
+    "start": "python -m http.server 5500"
+  }
+}
