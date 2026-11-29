@@ -84,6 +84,8 @@ const translations = {
     heroVideos: "Ver edición de vídeo",
     statsAreas: "Áreas<br />complementarias",
     statsFocus: "Visión de<br />captación",
+    locationText: "La Habana, Cuba",
+    ageText: "años",
     service1: "Prospección, cualificación y reservas directas.",
     service2: "Mensajes estratégicos, objeciones y seguimiento.",
     service3Title: "Editor de vídeo",
@@ -106,8 +108,15 @@ const translations = {
     videosNote: "Edición y narrativa visual",
     settingEyebrow: "03 — Caso de setting real",
     settingTitle: "De un lead frío<br />a una reunión agendada.",
-    settingDescription: "Conversación real adaptada para mostrar el proceso: diagnóstico inicial, identificación del problema, manejo de objeciones y cierre de agenda."
-    ,
+    settingDescription: "Conversación real adaptada para mostrar el proceso: diagnóstico inicial, identificación del problema, manejo de objeciones y cierre de agenda.",
+    video1Title: "Contenido corporativo",
+    video1Desc: "Vídeo de presentación empresarial con ritmo dinámico, estructura visual cuidada y enfoque en transmitir confianza, profesionalidad y reconocimiento de marca.",
+    video2Title: "Appointment Setting",
+    video2Desc: "Demostración de prospección y conversación comercial, diseñada para captar atención, calificar necesidades y llevar al prospecto hacia una reunión cualificada.",
+    video3Title: "Vídeo premium — Clínica Anna Lasuta Frolova",
+    video3Desc: "Vídeo premium diseñado para elevar la imagen de la Clínica Anna Lasuta Frolova: edición cuidada, composición elegante y narrativa visual enfocada en transmitir confianza, cercanía y profesionalismo médico.",
+    video4Title: "Contenido creativo",
+    video4Desc: "Edición con narrativa emocional y ritmo visual: selección de planos, cortes precisos y sincronización pensados para retener al espectador y reforzar el mensaje.",
     hungerText: "Tengo 18 años y hambre de sobra. No empecé con contactos ni con recursos, empecé con ganas. Cada mensaje que envío, cada vídeo que edito y cada «no» que recibo me acercan a lo que quiero construir. No espero la oportunidad perfecta: la busco, la provoco y la trabajo hasta que se convierte en resultado."
   },
   en: {
@@ -122,6 +131,8 @@ const translations = {
     heroVideos: "View video editing",
     statsAreas: "Complementary<br />areas",
     statsFocus: "Lead<br />generation",
+    locationText: "Havana, Cuba",
+    ageText: "years",
     service1: "Prospecting, qualification and direct bookings.",
     service2: "Strategic messages, objections and follow-up.",
     service3Title: "Video editor",
@@ -144,8 +155,15 @@ const translations = {
     videosNote: "Editing and visual storytelling",
     settingEyebrow: "03 — Real setting case",
     settingTitle: "From a cold lead<br />to a scheduled meeting.",
-    settingDescription: "Adapted real conversation showing the process: initial diagnosis, problem identification, objection handling and booking."
-    ,
+    settingDescription: "Adapted real conversation showing the process: initial diagnosis, problem identification, objection handling and booking.",
+    video1Title: "Corporate content",
+    video1Desc: "A business presentation video with dynamic pacing, carefully structured visuals and a clear focus on trust, professionalism and brand recognition.",
+    video2Title: "Appointment setting",
+    video2Desc: "A prospecting and sales conversation demo created to capture attention, qualify needs and move the prospect toward a high-quality meeting.",
+    video3Title: "Premium video — Anna Lasuta Frolova Clinic",
+    video3Desc: "A premium video designed to elevate the image of Anna Lasuta Frolova Clinic: refined editing, elegant composition and visual storytelling focused on trust, approachability and medical professionalism.",
+    video4Title: "Creative content",
+    video4Desc: "Emotion-led editing with visual rhythm, precise cuts and intentional synchronization designed to hold attention and reinforce the core message.",
     hungerText: "I'm 18 and full of hunger. I did not start with connections or resources; I started with desire. Every message I send, every video I edit and every “no” I receive brings me closer to what I want to build. I do not wait for the perfect opportunity: I find it, create it and work it until it becomes a result."
   }
 };
