@@ -1,3 +1,9 @@
+/* ==========================================================
+   LEAD IT TO ME — Evian Fernández Cabrera
+   Digital & Business Assistant Portfolio Script
+   Zero dependencies · Lightweight · Full EN / ES i18n
+   ========================================================== */
+
 const spanishConversation = [
   { type: "sent", text: "Hola! Soy Evian. Vi tu clínica en Google Maps y me llamó la atención que tengáis un 5.0 con 14 reseñas. Se nota que cuidáis mucho a los pacientes. ¿Los pacientes nuevos os llegan más por boca a boca o por Google?", time: "1:50" },
   { type: "received", text: "Buenas tardes! De todo. Y de redes sociales también.", time: "2:13" },
@@ -34,365 +40,717 @@ const englishConversation = [
   { type: "sent", text: "Perfect. It is booked. I will send you the Meet link and send you a reminder.", time: "2:33" }
 ];
 
-let conversation = spanishConversation;
+const translations = {
+  en: {
+    pageTitle: "Evian Fernández Cabrera — Digital & Business Assistant | Lead It To Me",
+    pageMetaDesc: "Evian Fernández Cabrera — Lead It To Me. Digital & Business Assistant helping clinics, agencies, coaches, and SMBs save time, stay organized, manage client communication, and run daily operations smoothly.",
+    skipLink: "Skip to content",
+
+    navHome: "Home",
+    navAbout: "About",
+    navServices: "Services",
+    navExperience: "Experience",
+    navPortfolio: "Proof of Work",
+    navPricing: "Pricing",
+    navContact: "Contact",
+    navCta: "Let's Talk <span aria-hidden=\"true\">↗</span>",
+
+    heroStatus: "Digital &amp; Business Assistant · Remote Support",
+    heroTitle: "Your Business Needs More Than an <span>Assistant.</span>",
+    heroSubtitle: "Your remote partner for administrative support, client communication, sales assistance and digital operations.",
+    heroValueProp: "“I help business owners save time, stay organized, manage client communication, and keep their daily operations running smoothly.”",
+    whoIHelpLabel: "Supporting:",
+    aud1: "Aesthetic &amp; Dental Clinics",
+    aud2: "Marketing Agencies",
+    aud3: "Coaches &amp; Consultants",
+    aud4: "SMBs &amp; Founders",
+    heroCtaPrimary: "Let's Work Together <span aria-hidden=\"true\">↗</span>",
+    heroCtaSecondary: "Explore My Services <span aria-hidden=\"true\">↘</span>",
+    heroWhatsapp: "WhatsApp",
+    portraitRole: "DIGITAL &amp; BUSINESS ASSISTANT",
+    locationText: "Havana, Cuba",
+    remoteMode: "Remote · International Clients",
+
+    aboutEyebrow: "01 — About Me",
+    aboutTitle: "A reliable partner you can <span>delegate to with confidence.</span>",
+    metaPositionLabel: "Positioning",
+    metaPositionVal: "Digital &amp; Business Assistant",
+    metaBrandLabel: "Personal Brand",
+    metaWorkModeLabel: "Collaboration",
+    metaWorkModeVal: "Remote · International Teams",
+    metaLangLabel: "Languages",
+    metaLangVal: "English (Intermediate) · Spanish (Native)",
+    aboutP1: "I'm Evian Fernández Cabrera, a remote Digital &amp; Business Assistant focused on helping business owners stay organized, communicate clearly with clients, and keep daily operations running smoothly.",
+    aboutP2: "My background spans sales, appointment setting, client communication, and social media management. That combination allows me to support your business not only with routine tasks, but also with lead follow-up, scheduling, and keeping your digital presence structured.",
+    aboutP3: "When you delegate to me, you get clear updates, disciplined follow-through, and a solution-oriented mindset designed to save you time so you can focus on higher-level decisions.",
+    aboutP4: "Built for long-term remote collaboration with clinics, marketing agencies, coaches, consultants, and growing businesses.",
+
+    servicesEyebrow: "02 — Services",
+    servicesTitle: "Three Core Areas of <span>Business Support.</span>",
+    servicesSubtitle: "Structured remote assistance designed to reduce your workload, improve follow-up, and keep operations organized.",
+    srvATitle: "Administrative Support",
+    srvADesc: "Keep your daily operations, tasks, documents, and schedules structured and under control.",
+    srvAL1: "Task organization",
+    srvAL2: "Digital administrative management",
+    srvAL3: "Document preparation",
+    srvAL4: "Online research",
+    srvAL5: "Information organization",
+    srvAL6: "Calendar &amp; meeting coordination",
+    srvAL7: "Daily operations support",
+    srvBTitle: "Sales &amp; Client Support",
+    srvBDesc: "Respond promptly, follow up with prospects, and maintain clear communication across your pipeline.",
+    srvBL1: "Prospecting potential clients",
+    srvBL2: "Lead generation",
+    srvBL3: "Lead qualification",
+    srvBL4: "Appointment setting",
+    srvBL5: "Prospect follow-up",
+    srvBL6: "Message &amp; inquiry management",
+    srvBL7: "Customer communication",
+    srvBL8: "Commercial pipeline organization",
+    srvCTitle: "Digital Management",
+    srvCDesc: "Maintain an active, organized online presence with complementary content and short-form editing support.",
+    srvCL1: "Social media management",
+    srvCL2: "Content scheduling &amp; publishing",
+    srvCL3: "Canva graphic design",
+    srvCL4: "Copywriting",
+    srvCL5: "Short-form video editing (complementary)",
+    srvCL6: "Reels, TikToks &amp; YouTube Shorts",
+    srvCL7: "Digital content organization",
+    srvCta: "Discuss this support ↗",
+    stackEyebrow: "TOOLS &amp; PLATFORMS",
+    stackTitle: "Tools I use to organize workflows, communication &amp; digital presence",
+    toolSheetsDesc: "Cloud tracking &amp; reporting",
+    toolExcelDesc: "Organization &amp; tracking",
+    toolCrmDesc: "Pipeline &amp; lead management",
+    toolWaDesc: "Client communication &amp; follow-up",
+    toolMeetDesc: "Meeting coordination",
+    toolMetaDesc: "Campaign support &amp; lead gen",
+    toolAiTitle: "AI Agents",
+    toolAiDesc: "Workflow support &amp; productivity",
+    toolCanvaDesc: "Social graphics &amp; layouts",
+    toolCapcutDesc: "Complementary video editing",
+    toolSocialsTitle: "Social Platforms",
+    toolSocialsDesc: "All major channels",
+
+    expEyebrow: "03 — Experience",
+    expTitle: "Real Roles &amp; <span>Proven Responsibilities.</span>",
+    expNote: "Documented experience across commercial outreach, client communication, and social media management.",
+    exp1Type: "Agency Experience",
+    exp1Role: "Appointment Setter &amp; Sales Development Representative (SDR)",
+    exp1Summary: "Supporting prospecting, lead qualification, follow-up, and meeting coordination for aesthetic clinics through structured, professional commercial conversations.",
+    exp1F1: "Prospecting",
+    exp1F2: "Lead qualification",
+    exp1F3: "Cold outreach",
+    exp1F4: "Customer communication",
+    exp1F5: "Objection handling",
+    exp1F6: "Lead follow-up",
+    exp1F7: "Meeting coordination",
+    exp1F8: "Appointment scheduling",
+    exp2Type: "Digital Management Experience",
+    exp2Role: "Community Management &amp; Digital Communication",
+    exp2Summary: "Managed social media channels, organized content publishing, supported brand promotion, and kept digital communication clear and consistent.",
+    exp2F1: "Social media management",
+    exp2F2: "Digital communication",
+    exp2F3: "Content organization",
+    exp2F4: "Content publishing",
+    exp2F5: "Brand promotion",
+    exp3Type: "Commercial Experience · 1 Year",
+    exp3Company: "Sales Experience",
+    exp3Role: "Sales Representative",
+    exp3Summary: "One year promoting and selling appliances with direct customer service, clear product presentation, and attentive sales communication.",
+    exp3F1: "Product promotion",
+    exp3F2: "Customer service",
+    exp3F3: "Sales communication",
+    exp3F4: "Product presentation",
+    exp3F5: "Customer interaction",
+    exp4Type: "Complementary Independent Practice",
+    exp4Company: "Independent Digital Services",
+    exp4Role: "Project-Based Content &amp; Editing Support",
+    exp4Summary: "Independent project work offered alongside business support roles — producing social graphics, copywriting, and short-form edited videos when needed.",
+    exp4F1: "Canva designs",
+    exp4F2: "Copywriting",
+    exp4F3: "Social media content",
+    exp4F4: "Short-form video editing",
+    exp4F5: "Brand content adaptation",
+
+    whyEyebrow: "04 — Why Work With Me",
+    whyTitle: "Dependable Support Built on <span>Clear Habits.</span>",
+    whyNote: "What business owners can expect when delegating day-to-day responsibilities to me.",
+    pil1Title: "Organization &amp; Responsibility",
+    pil1Desc: "I keep tasks, documents, and priorities structured so nothing important falls through the cracks.",
+    pil2Title: "Clear Communication",
+    pil2Desc: "Consistent updates, respectful client messaging, and direct communication so you always know the status.",
+    pil3Title: "Adaptability",
+    pil3Desc: "Comfortable adjusting to your tools, workflows, and business style across remote environments.",
+    pil4Title: "Attention to Detail",
+    pil4Desc: "Careful execution on messages, schedules, tracking sheets, and published materials.",
+    pil5Title: "Solution-Oriented Mindset",
+    pil5Desc: "Instead of only flagging obstacles, I look for practical ways to keep tasks moving forward.",
+    pil6Title: "Remote Work Ready",
+    pil6Desc: "Equipped to collaborate reliably with international teams and business owners online.",
+    pil7Title: "Commitment to Tasks &amp; Deadlines",
+    pil7Desc: "I treat delegated responsibilities seriously, working with discipline to meet agreed timelines and expectations.",
+
+    proofEyebrow: "05 — Portfolio &amp; Proof of Work",
+    proofTitle: "Verified Experience, Testimonials &amp; <span>Real Samples.</span>",
+    proofNote: "Real testimonials, outreach conversations, and digital content samples",
+    gerardRole: "Jayson Studios · Director",
+    proofCard2Quote: "“Evian is part of the Appointment Setting &amp; SDR team at Jayson Studios, prospecting and qualifying leads for aesthetic clinics with discipline and focus.”",
+    viewLinkedin: "View LinkedIn profile ↗",
+    zoomHint: "View full screenshot ↗",
+    proofChatBadge: "REAL CONVERSATION · WHATSAPP",
+    proofCard1Title: "Meeting scheduled from a cold lead",
+    proofCard1Desc: "Prospecting, calendar objection handling, and confirmed Google Meet call for an aesthetic clinic.",
+    jaysonSub: "Appointment Setting &amp; SDR",
+    proofJaysonText: "Supporting prospecting, lead qualification, follow-up, and meeting coordination for aesthetic clinics.",
+    lunaBadge: "COMMUNITY MANAGEMENT",
+    proofLunaText: "Experience managing social media publishing, digital communication, and content organization.",
+    settingEyebrow: "Client Communication Example",
+    settingTitle: "From a cold lead to a <span>scheduled meeting.</span>",
+    settingDescription: "Adapted real conversation showing how I manage business inquiries: listening to the clinic's situation, handling scheduling objections calmly, and confirming a Google Meet call.",
+    fact1: "key stages",
+    fact2: "booked meeting",
+    fact3: "days strategy",
+    clientName: "Client",
+    onlineStatus: "online",
+    chatDate: "November 11",
+    chatStart: "Start conversation",
+    chatNext: "Next message",
+    samplesEyebrow: "Selected Digital Content Samples",
+    samplesTitle: "Complementary content &amp; <span>short-form video work.</span>",
+    portfolioNote: "Click any video reel to play it in full screen",
+    filterAll: "All Work",
+    filterMedical: "Medical &amp; Aesthetic Clinics",
+    filterSales: "Sales &amp; Appointment Setting",
+    filterHealthcare: "Healthcare Campaigns",
+    filterSocial: "Social Media Content",
+    filterBrand: "Business &amp; Brand Content",
+    badgeClinics: "MEDICAL",
+    badgeSales: "SALES",
+    badgeHealth: "HEALTHCARE",
+    badgeSocial: "SOCIAL MEDIA",
+    badgeBrand: "BRAND",
+    catMedicalLabel: "Medical &amp; Aesthetic Clinics",
+    catSalesLabel: "Sales &amp; Appointment Setting",
+    catHealthLabel: "Healthcare Campaigns",
+    catSocialLabel: "Social Media Content",
+    catBrandLabel: "Business &amp; Brand Content",
+    roleLabel: "Role:",
+    toolLabel: "Tool:",
+    proj1Title: "Clínica Dental CDMX",
+    proj1Desc: "Vertical reel designed for a dental clinic in Mexico City with agile pacing, dynamic captions, and clear trust-building for WhatsApp inquiries.",
+    proj1Role: "Short-form Video Editing",
+    proj2Title: "Clínica Anna Lasuta Frolova",
+    proj2Desc: "Refined vertical video crafted to support the visual image of Clínica Anna Lasuta Frolova with clean framing and calm, trust-oriented storytelling.",
+    proj2Role: "Video Editing &amp; Visual Pacing",
+    proj3Title: "Appointment Setter · My Journey",
+    proj3Desc: "Personal brand piece reflecting discipline, outreach consistency, and a structured mindset focused on commercial conversations and scheduling.",
+    proj3Role: "Concept, Scripting &amp; Editing",
+    proj4Title: "Luna Diagnostic · Cardiovascular",
+    proj4Desc: "Cardiovascular awareness campaign for Luna Diagnostic with an emotional hook on heart health, dynamic subtitles, and clear pacing for retention.",
+    proj4Role: "Campaign Video Editing",
+    proj5Title: "Luna Diagnostic · Preventive Health",
+    proj5Desc: "Awareness piece using the visual metaphor of a collapsing building to illustrate the importance of preventive health care with a strong hook and message.",
+    proj5Role: "Campaign Video Editing",
+    proj6VisualLabel: "Content Organization &amp; Publishing",
+    proj6Title: "Luna Diagnostic Imaging · Social Presence",
+    proj6Desc: "Community management experience covering publishing schedules, content organization, digital communication, and brand promotion.",
+    proj6Role: "Community Management",
+    proj7VisualLabel: "Visual Adaptation &amp; Copywriting",
+    proj7Title: "Independent Brand Content Support",
+    proj7Desc: "Adapted digital graphics, social copywriting, and short-form content structured to keep brand messaging clear and consistent across channels.",
+    proj7Role: "Content &amp; Copy Support",
+
+    processEyebrow: "06 — Working Process",
+    processTitle: "How We Start <span>Working Together.</span>",
+    processNote: "A clear, step-by-step remote onboarding process with no unnecessary friction.",
+    step1Num: "Step 01",
+    step1Title: "Initial Conversation",
+    step1Desc: "Reach out via WhatsApp for a brief, direct conversation about your business and goals.",
+    step2Num: "Step 02",
+    step2Title: "Understanding Your Needs",
+    step2Desc: "We review the daily bottlenecks, client messages, or operations taking up your time.",
+    step3Num: "Step 03",
+    step3Title: "Defining Tasks &amp; Priorities",
+    step3Desc: "We agree on exact responsibilities, communication channels, schedule, and realistic deliverables.",
+    step4Num: "Step 04",
+    step4Title: "Starting Collaboration",
+    step4Desc: "I organize your tools and workflows and begin executing the agreed tasks consistently.",
+    step5Num: "Step 05",
+    step5Title: "Ongoing Support",
+    step5Desc: "Clear progress updates, follow-up on pending items, and continuous alignment as your needs evolve.",
+
+    pricingEyebrow: "07 — Pricing &amp; Collaboration",
+    pricingTitle: "Structured Support <span>Options.</span>",
+    pricingNote: "Clear weekly scope agreed in advance — no unlimited-availability promises",
+    tier1Name: "Starter Support",
+    tier1Price: "Custom",
+    tier1Unit: "based on scope",
+    tier1Sub: "For business owners who need reliable administrative support and day-to-day organization.",
+    tier1F1: "Task &amp; information organization",
+    tier1F2: "Document preparation &amp; online research",
+    tier1F3: "Calendar &amp; meeting coordination",
+    tier1F4: "Agreed weekly hours and clear priorities",
+    tier1Cta: "Request a Quote ↗",
+    tier2Badge: "POPULAR",
+    tier2Name: "Business Support",
+    usdWeek: "USD / week",
+    tier2Sub: "For businesses needing administrative organization, social presence, and ongoing client communication management.",
+    tier2F1: "Everything agreed under administrative &amp; organization needs",
+    tier2F2: "Message, inquiry &amp; comment management",
+    tier2F3: "Social media scheduling, publishing &amp; Canva designs",
+    tier2F4: "Copywriting &amp; organized lead follow-up",
+    tier2F5: "Clear weekly scope (no unlimited availability)",
+    tier2Cta: "Start Business Support ↗",
+    tier3Name: "Business Growth Support",
+    tier3Sub: "For businesses that also want commercial support, prospecting, meeting coordination, and complementary content.",
+    tier3F1: "Business Support scope (communication &amp; digital management)",
+    tier3F2: "Lead prospecting, qualification &amp; appointment setting",
+    tier3F3: "Pipeline tracking &amp; Google Meet coordination",
+    tier3F4: "Complementary short-form video editing (CapCut Pro)",
+    tier3F5: "Defined weekly deliverables agreed upfront",
+    tier3Cta: "Discuss Growth Support ↗",
+    scopeNoteTitle: "Scope &amp; availability",
+    scopeNoteText: "Every collaboration is organized around agreed tasks, working hours, and realistic weekly deliverables — never unlimited availability.",
+    paymentTitle: "Payment methods",
+    paymentText: "PayPal or USDT (Binance TRC20/BEP20).",
+    optBadge: "COMPLEMENTARY ADD-ON",
+    optTitle: "Looking only for short-form video editing plans or packs?",
+    optToggle: "View options +",
+    blockATier: "Weekly Video Editing Plan (CapCut Pro)",
+    blockASub: "Single sample video: <strong>$15 USD</strong> · Weekly plan: <strong>$65 USD / week</strong> for short-form Reels / TikTok / Shorts within agreed volume and complexity.",
+    planCta: "Ask about this plan ↗",
+    pack1Code: "PACK 01 · SAMPLE",
+    packUnit1: "video",
+    packUnit: "videos",
+    pack1Note: "Ideal to test style and pacing",
+    pack2Cost: "$13 USD each",
+    pack3Cost: "$12 USD each",
+    pack4Cost: "$11 USD each",
+    packCta: "Request Pack 01 ↗",
+    packCta2: "Request Pack 02 ↗",
+    packCta3: "Request Pack 03 ↗",
+    packCta4: "Request Pack 04 ↗",
+    calcEyebrow: "VIDEO BUDGET CALCULATOR",
+    calcTitle: "Estimate your weekly video budget.",
+    calcDesc: "Select how many short-form videos you need per week to see the recommended rate or pack.",
+    calcLabel: "Videos needed per week:",
+    preset1: "1 video",
+    preset5: "5 videos",
+    preset10: "10 videos",
+    preset20: "20 videos",
+    calcCta: "Book this estimate ↗",
+    faq1Q: "Do you work with international clients remotely?",
+    faq1A: "Yes. I work 100% remotely with businesses, agencies, clinics, and founders internationally.",
+    faq2Q: "How do we define tasks and hours?",
+    faq2A: "Before starting, we agree on exact tasks, priorities, communication channels, and weekly scope so expectations stay clear.",
+    faq3Q: "What payment methods do you accept?",
+    faq3A: "PayPal or USDT (Binance TRC20/BEP20).",
+    faq4Q: "Can I include short-form video editing?",
+    faq4A: "Yes, short-form editing in CapCut Pro is available as a complementary service or separate pack with fast turnaround.",
+
+    contactEyebrow: "08 — Contact",
+    contactTitle: "Let's Make Things <span>Happen.</span>",
+    contactSub: "Ready to save time, stay organized, and delegate daily operations to a reliable remote partner? Message me directly and let's discuss how I can support your business.",
+    contactBtnWa: "Contact Me on WhatsApp",
+    contactBtnProject: "Discuss a Collaboration",
+    contactBtnServices: "Review Services",
+    contactLocLabel: "Location:",
+    footerLocation: "Havana, Cuba",
+    footerRoles: "Digital &amp; Business Assistant <b>·</b> Administrative Support <b>·</b> Sales &amp; Client Support <b>·</b> Digital Management",
+    backToTop: "Back to top ↑"
+  },
+  es: {
+    pageTitle: "Evian Fernández Cabrera — Digital & Business Assistant | Lead It To Me",
+    pageMetaDesc: "Evian Fernández Cabrera — Lead It To Me. Digital & Business Assistant ayudando a clínicas, agencias, coaches y pymes a ahorrar tiempo, mantener el orden, gestionar la comunicación con clientes y operar mejor día a día.",
+    skipLink: "Saltar al contenido",
+
+    navHome: "Inicio",
+    navAbout: "Sobre mí",
+    navServices: "Servicios",
+    navExperience: "Experiencia",
+    navPortfolio: "Prueba de trabajo",
+    navPricing: "Planes",
+    navContact: "Contacto",
+    navCta: "Hablemos <span aria-hidden=\"true\">↗</span>",
+
+    heroStatus: "Digital &amp; Business Assistant · Soporte Remoto",
+    heroTitle: "Tu negocio necesita más que un <span>asistente.</span>",
+    heroSubtitle: "Tu aliado remoto para soporte administrativo, comunicación con clientes, asistencia comercial y operaciones digitales.",
+    heroValueProp: "“Ayudo a dueños de negocio a ahorrar tiempo, mantenerse organizados, gestionar la comunicación con sus clientes y mantener sus operaciones diarias funcionando con orden.”",
+    whoIHelpLabel: "Apoyando a:",
+    aud1: "Clínicas estéticas y dentales",
+    aud2: "Agencias de marketing",
+    aud3: "Coaches y consultores",
+    aud4: "Pymes y empresarios",
+    heroCtaPrimary: "Trabajemos juntos <span aria-hidden=\"true\">↗</span>",
+    heroCtaSecondary: "Explorar mis servicios <span aria-hidden=\"true\">↘</span>",
+    heroWhatsapp: "WhatsApp",
+    portraitRole: "DIGITAL &amp; BUSINESS ASSISTANT",
+    locationText: "La Habana, Cuba",
+    remoteMode: "Remoto · Clientes internacionales",
+
+    aboutEyebrow: "01 — Sobre mí",
+    aboutTitle: "Un aliado confiable en quien <span>delegar con tranquilidad.</span>",
+    metaPositionLabel: "Posicionamiento",
+    metaPositionVal: "Digital &amp; Business Assistant",
+    metaBrandLabel: "Marca personal",
+    metaWorkModeLabel: "Colaboración",
+    metaWorkModeVal: "Remoto · Equipos internacionales",
+    metaLangLabel: "Idiomas",
+    metaLangVal: "Inglés (Intermedio) · Español (Nativo)",
+    aboutP1: "Soy Evian Fernández Cabrera, Digital &amp; Business Assistant remoto enfocado en ayudar a empresarios a mantenerse organizados, comunicarse con claridad con sus clientes y mantener sus operaciones diarias bajo control.",
+    aboutP2: "Mi experiencia abarca ventas, appointment setting, comunicación con clientes y gestión de redes sociales. Esa combinación me permite apoyar no solo con tareas operativas, sino también con seguimiento de prospectos, coordinación de agendas y orden digital.",
+    aboutP3: "Cuando delegas en mí obtienes actualizaciones claras, seguimiento disciplinado y una mentalidad orientada a soluciones para que puedas concentrarte en decisiones más importantes.",
+    aboutP4: "Preparado para colaboraciones remotas con clínicas, agencias de marketing, coaches, consultores y negocios en crecimiento.",
+
+    servicesEyebrow: "02 — Servicios",
+    servicesTitle: "Tres áreas clave de <span>soporte empresarial.</span>",
+    servicesSubtitle: "Asistencia remota estructurada para reducir tu carga operativa, mejorar el seguimiento y mantener el orden.",
+    srvATitle: "Administrative Support",
+    srvADesc: "Mantén tus operaciones diarias, tareas, documentos y agendas organizados y bajo control.",
+    srvAL1: "Organización de tareas",
+    srvAL2: "Gestión administrativa digital",
+    srvAL3: "Preparación de documentos",
+    srvAL4: "Investigación online",
+    srvAL5: "Organización de información",
+    srvAL6: "Gestión de agendas y coordinación",
+    srvAL7: "Apoyo en operaciones diarias",
+    srvBTitle: "Sales &amp; Client Support",
+    srvBDesc: "Responde con agilidad, da seguimiento a tus prospectos y mantén una comunicación clara en tu pipeline.",
+    srvBL1: "Prospección de clientes potenciales",
+    srvBL2: "Lead generation",
+    srvBL3: "Lead qualification",
+    srvBL4: "Appointment setting",
+    srvBL5: "Seguimiento de prospectos",
+    srvBL6: "Gestión de mensajes y consultas",
+    srvBL7: "Customer communication",
+    srvBL8: "Organización de pipelines comerciales",
+    srvCTitle: "Digital Management",
+    srvCDesc: "Mantén una presencia digital activa y organizada con apoyo complementario en contenido y edición de vídeo corto.",
+    srvCL1: "Gestión de redes sociales",
+    srvCL2: "Programación y publicación de contenido",
+    srvCL3: "Creación de diseños con Canva",
+    srvCL4: "Copywriting",
+    srvCL5: "Edición de vídeos cortos (complementario)",
+    srvCL6: "Reels, TikToks y YouTube Shorts",
+    srvCL7: "Organización de contenido digital",
+    srvCta: "Hablar sobre este soporte ↗",
+    stackEyebrow: "HERRAMIENTAS Y PLATAFORMAS",
+    stackTitle: "Herramientas que uso para organizar flujos, comunicación y presencia digital",
+    toolSheetsDesc: "Control y reportes en la nube",
+    toolExcelDesc: "Organización y seguimiento",
+    toolCrmDesc: "Gestión de pipeline y leads",
+    toolWaDesc: "Comunicación y seguimiento",
+    toolMeetDesc: "Coordinación de reuniones",
+    toolMetaDesc: "Apoyo en campañas y captación",
+    toolAiTitle: "Agentes de IA",
+    toolAiDesc: "Soporte de flujos y productividad",
+    toolCanvaDesc: "Diseños y piezas para redes",
+    toolCapcutDesc: "Edición de vídeo complementaria",
+    toolSocialsTitle: "Plataformas sociales",
+    toolSocialsDesc: "Todos los canales principales",
+
+    expEyebrow: "03 — Experiencia",
+    expTitle: "Roles reales y <span>responsabilidades comprobables.</span>",
+    expNote: "Experiencia documentada en prospección comercial, comunicación con clientes y gestión de redes sociales.",
+    exp1Type: "Experiencia en agencia",
+    exp1Role: "Appointment Setter &amp; Sales Development Representative (SDR)",
+    exp1Summary: "Apoyo en prospección, cualificación de leads, seguimiento y coordinación de reuniones para clínicas estéticas mediante conversaciones comerciales claras y estructuradas.",
+    exp1F1: "Prospección",
+    exp1F2: "Cualificación de leads",
+    exp1F3: "Outreach en frío",
+    exp1F4: "Comunicación con clientes",
+    exp1F5: "Manejo de objeciones",
+    exp1F6: "Seguimiento de leads",
+    exp1F7: "Coordinación de reuniones",
+    exp1F8: "Agendamiento de citas",
+    exp2Type: "Experiencia en gestión digital",
+    exp2Role: "Community Management y Comunicación Digital",
+    exp2Summary: "Gestión de redes sociales, organización de contenido, publicación constante y comunicación digital clara y consistente.",
+    exp2F1: "Gestión de redes sociales",
+    exp2F2: "Comunicación digital",
+    exp2F3: "Organización de contenido",
+    exp2F4: "Publicación de contenido",
+    exp2F5: "Promoción de marca",
+    exp3Type: "Experiencia comercial · 1 año",
+    exp3Company: "Experiencia en Ventas",
+    exp3Role: "Representante de Ventas",
+    exp3Summary: "Un año promocionando y vendiendo electrodomésticos con atención directa al cliente, presentación clara de productos y comunicación comercial.",
+    exp3F1: "Promoción de productos",
+    exp3F2: "Servicio al cliente",
+    exp3F3: "Comunicación de ventas",
+    exp3F4: "Presentación de productos",
+    exp3F5: "Interacción con clientes",
+    exp4Type: "Práctica independiente complementaria",
+    exp4Company: "Servicios Digitales Independientes",
+    exp4Role: "Soporte por proyecto en contenido y edición",
+    exp4Summary: "Trabajos independientes desarrollados en paralelo a roles de soporte empresarial: diseños gráficos, copywriting y edición de vídeo corto cuando se requiere.",
+    exp4F1: "Diseños en Canva",
+    exp4F2: "Copywriting",
+    exp4F3: "Contenido para redes sociales",
+    exp4F4: "Edición de vídeo corto",
+    exp4F5: "Adaptación de contenido de marca",
+
+    whyEyebrow: "04 — Por qué trabajar conmigo",
+    whyTitle: "Soporte confiable basado en <span>hábitos claros.</span>",
+    whyNote: "Lo que puedes esperar al delegar responsabilidades diarias en mí.",
+    pil1Title: "Organización y responsabilidad",
+    pil1Desc: "Mantengo tareas, documentos y prioridades estructurados para que nada importante se quede pendiente.",
+    pil2Title: "Comunicación clara",
+    pil2Desc: "Actualizaciones constantes, trato respetuoso hacia tus clientes y comunicación directa sobre cada avance.",
+    pil3Title: "Adaptabilidad",
+    pil3Desc: "Me adapto con facilidad a tus herramientas, flujos de trabajo y estilo de negocio en entornos remotos.",
+    pil4Title: "Atención al detalle",
+    pil4Desc: "Cuidado en mensajes, agendas, hojas de seguimiento y materiales publicados.",
+    pil5Title: "Mentalidad orientada a soluciones",
+    pil5Desc: "Más allá de señalar un problema, busco opciones prácticas para que las tareas avancen.",
+    pil6Title: "Trabajo remoto",
+    pil6Desc: "Preparado para colaborar de forma confiable con equipos y empresarios internacionales online.",
+    pil7Title: "Compromiso con las tareas y los plazos",
+    pil7Desc: "Asumo cada responsabilidad delegada con disciplina para cumplir los tiempos y expectativas acordadas.",
+
+    proofEyebrow: "05 — Portfolio y prueba de trabajo",
+    proofTitle: "Experiencia verificada, testimonios y <span>ejemplos reales.</span>",
+    proofNote: "Testimonios reales, conversaciones de prospección y muestras digitales",
+    gerardRole: "Jayson Studios · Director",
+    proofCard2Quote: "“Evian forma parte del equipo de Appointment Setting &amp; SDR en Jayson Studios, prospectando y calificando leads para clínicas estéticas con disciplina y foco en agenda.”",
+    viewLinkedin: "Ver perfil en LinkedIn ↗",
+    zoomHint: "Ver captura completa ↗",
+    proofChatBadge: "CONVERSACIÓN REAL · WHATSAPP",
+    proofCard1Title: "Reunión agendada desde lead en frío",
+    proofCard1Desc: "Prospección, manejo de objeción de agenda y llamada confirmada en Google Meet para clínica estética.",
+    jaysonSub: "Appointment Setting &amp; SDR",
+    proofJaysonText: "Apoyo en prospección, cualificación de leads, seguimiento y coordinación de reuniones para clínicas estéticas.",
+    lunaBadge: "COMMUNITY MANAGEMENT",
+    proofLunaText: "Experiencia gestionando publicación en redes sociales, comunicación digital y organización de contenido.",
+    settingEyebrow: "Ejemplo de comunicación comercial",
+    settingTitle: "De un lead frío a una <span>reunión agendada.</span>",
+    settingDescription: "Conversación real adaptada que muestra cómo gestiono consultas comerciales: escuchar la situación de la clínica, manejar objeciones con calma y confirmar una llamada en Google Meet.",
+    fact1: "etapas clave",
+    fact2: "reunión cerrada",
+    fact3: "días de estrategia",
+    clientName: "Cliente",
+    onlineStatus: "conectado",
+    chatDate: "11 de noviembre",
+    chatStart: "Iniciar conversación",
+    chatNext: "Siguiente mensaje",
+    samplesEyebrow: "Muestras seleccionadas de contenido",
+    samplesTitle: "Contenido complementario y <span>edición de vídeo corto.</span>",
+    portfolioNote: "Haz clic en cualquier reel para reproducirlo en pantalla completa",
+    filterAll: "Todo",
+    filterMedical: "Clínicas médicas y estéticas",
+    filterSales: "Ventas y Appointment Setting",
+    filterHealthcare: "Campañas de salud",
+    filterSocial: "Contenido para redes",
+    filterBrand: "Contenido de marca",
+    badgeClinics: "MÉDICO",
+    badgeSales: "VENTAS",
+    badgeHealth: "SALUD",
+    badgeSocial: "REDES",
+    badgeBrand: "MARCA",
+    catMedicalLabel: "Clínicas médicas y estéticas",
+    catSalesLabel: "Ventas y Appointment Setting",
+    catHealthLabel: "Campañas de salud",
+    catSocialLabel: "Contenido para redes",
+    catBrandLabel: "Contenido de marca",
+    roleLabel: "Participación:",
+    toolLabel: "Herramienta:",
+    proj1Title: "Clínica Dental CDMX",
+    proj1Desc: "Reel vertical para clínica dental en Ciudad de México con ritmo ágil, subtítulos dinámicos y enfoque en generar confianza para consultas por WhatsApp.",
+    proj1Role: "Edición de vídeo corto",
+    proj2Title: "Clínica Anna Lasuta Frolova",
+    proj2Desc: "Vídeo vertical cuidado para respaldar la imagen visual de Clínica Anna Lasuta Frolova con encuadre limpio y narrativa orientada a la confianza médica.",
+    proj2Role: "Edición y ritmo visual",
+    proj3Title: "Appointment Setter · Mi Camino",
+    proj3Desc: "Pieza de marca personal sobre disciplina, constancia en outreach y mentalidad estructurada enfocada en conversaciones comerciales y agenda.",
+    proj3Role: "Concepto, guion y edición",
+    proj4Title: "Luna Diagnostic · Cardiovascular",
+    proj4Desc: "Campaña cardiovascular para Luna Diagnostic con hook emocional sobre el cuidado del corazón, subtítulos dinámicos y ritmo ágil para retención.",
+    proj4Role: "Edición de vídeo de campaña",
+    proj5Title: "Luna Diagnostic · Salud Preventiva",
+    proj5Desc: "Pieza de concientización con la metáfora visual de un edificio colapsando para ilustrar la importancia del cuidado preventivo de la salud.",
+    proj5Role: "Edición de vídeo de campaña",
+    proj6VisualLabel: "Organización y publicación",
+    proj6Title: "Luna Diagnostic Imaging · Presencia digital",
+    proj6Desc: "Experiencia en community management cubriendo publicación, organización de contenido, comunicación digital y promoción de marca.",
+    proj6Role: "Community Management",
+    proj7VisualLabel: "Adaptación visual y copywriting",
+    proj7Title: "Soporte independiente de contenido",
+    proj7Desc: "Adaptación de piezas gráficas, copywriting para redes y contenido de formato corto para mantener una comunicación clara y consistente.",
+    proj7Role: "Soporte de contenido y copy",
+
+    processEyebrow: "06 — Proceso de trabajo",
+    processTitle: "Cómo empezamos a <span>trabajar juntos.</span>",
+    processNote: "Un proceso remoto claro y paso a paso, sin complicaciones innecesarias.",
+    step1Num: "Paso 01",
+    step1Title: "Conversación inicial",
+    step1Desc: "Escríbeme por WhatsApp para una charla breve y directa sobre tu negocio y tus objetivos.",
+    step2Num: "Paso 02",
+    step2Title: "Entender tus necesidades",
+    step2Desc: "Revisamos qué tareas, mensajes de clientes u operaciones están consumiendo tu tiempo.",
+    step3Num: "Paso 03",
+    step3Title: "Definir tareas y prioridades",
+    step3Desc: "Acordamos responsabilidades concretas, canales, horario y entregables realistas.",
+    step4Num: "Paso 04",
+    step4Title: "Iniciar la colaboración",
+    step4Desc: "Organizo tus herramientas y flujos de trabajo y comienzo a ejecutar con constancia.",
+    step5Num: "Paso 05",
+    step5Title: "Soporte continuo",
+    step5Desc: "Actualizaciones claras de progreso, seguimiento de pendientes y alineación según evolucionen tus necesidades.",
+
+    pricingEyebrow: "07 — Planes y colaboración",
+    pricingTitle: "Opciones de soporte <span>estructurado.</span>",
+    pricingNote: "Alcance semanal acordado previamente — sin promesas de disponibilidad ilimitada",
+    tier1Name: "Starter Support",
+    tier1Price: "A medida",
+    tier1Unit: "según alcance",
+    tier1Sub: "Para empresarios que necesitan ayuda administrativa confiable y organización diaria.",
+    tier1F1: "Organización de tareas e información",
+    tier1F2: "Preparación de documentos e investigación online",
+    tier1F3: "Coordinación de agendas y reuniones",
+    tier1F4: "Horas semanales acordadas y prioridades claras",
+    tier1Cta: "Solicitar propuesta ↗",
+    tier2Badge: "DESTACADO",
+    tier2Name: "Business Support",
+    usdWeek: "USD / semana",
+    tier2Sub: "Para empresas que necesitan organización administrativa, presencia digital y gestión continua de comunicación con clientes.",
+    tier2F1: "Todo lo acordado en organización y soporte administrativo",
+    tier2F2: "Gestión de mensajes, consultas y comentarios",
+    tier2F3: "Programación, publicación en redes y diseños en Canva",
+    tier2F4: "Copywriting y seguimiento organizado de leads",
+    tier2F5: "Alcance semanal claro (sin disponibilidad ilimitada)",
+    tier2Cta: "Iniciar Business Support ↗",
+    tier3Name: "Business Growth Support",
+    tier3Sub: "Para empresas que también necesitan apoyo comercial, prospección, coordinación de reuniones y contenido complementario.",
+    tier3F1: "Alcance de Business Support (comunicación y gestión digital)",
+    tier3F2: "Prospección, cualificación y appointment setting",
+    tier3F3: "Seguimiento de pipeline y coordinación en Google Meet",
+    tier3F4: "Edición complementaria de vídeo corto (CapCut Pro)",
+    tier3F5: "Entregables semanales definidos por adelantado",
+    tier3Cta: "Hablar sobre Growth Support ↗",
+    scopeNoteTitle: "Alcance y disponibilidad",
+    scopeNoteText: "Cada colaboración se organiza en torno a tareas, horarios y entregables semanales realistas — nunca disponibilidad ilimitada.",
+    paymentTitle: "Métodos de pago",
+    paymentText: "PayPal o USDT (Binance TRC20/BEP20).",
+    optBadge: "SERVICIO COMPLEMENTARIO",
+    optTitle: "¿Buscas únicamente planes o packs de edición de vídeo corto?",
+    optToggle: "Ver opciones +",
+    blockATier: "Plan Semanal de Edición de Vídeo (CapCut Pro)",
+    blockASub: "Vídeo individual de muestra: <strong>$15 USD</strong> · Plan semanal: <strong>$65 USD / semana</strong> para Reels / TikTok / Shorts según volumen y complejidad acordada.",
+    planCta: "Consultar este plan ↗",
+    pack1Code: "PACK 01 · MUESTRA",
+    packUnit1: "video",
+    packUnit: "videos",
+    pack1Note: "Ideal para probar estilo y ritmo",
+    pack2Cost: "$13 USD c/u",
+    pack3Cost: "$12 USD c/u",
+    pack4Cost: "$11 USD c/u",
+    packCta: "Solicitar Pack 01 ↗",
+    packCta2: "Solicitar Pack 02 ↗",
+    packCta3: "Solicitar Pack 03 ↗",
+    packCta4: "Solicitar Pack 04 ↗",
+    calcEyebrow: "CALCULADORA DE VÍDEO",
+    calcTitle: "Calcula tu presupuesto semanal de vídeo.",
+    calcDesc: "Selecciona cuántos vídeos cortos necesitas por semana para ver la tarifa o pack recomendado.",
+    calcLabel: "Vídeos necesarios por semana:",
+    preset1: "1 vídeo",
+    preset5: "5 vídeos",
+    preset10: "10 vídeos",
+    preset20: "20 vídeos",
+    calcCta: "Consultar este cálculo ↗",
+    faq1Q: "¿Trabajas de forma remota con clientes internacionales?",
+    faq1A: "Sí. Trabajo 100% remoto con empresas, agencias, clínicas y emprendedores a nivel internacional.",
+    faq2Q: "¿Cómo definimos tareas y horarios?",
+    faq2A: "Antes de empezar acordamos tareas exactas, prioridades, canales de comunicación y alcance semanal para que todo esté claro.",
+    faq3Q: "¿Qué métodos de pago aceptas?",
+    faq3A: "PayPal o USDT (Binance TRC20/BEP20).",
+    faq4Q: "¿Puedo incluir edición de vídeo corto?",
+    faq4A: "Sí, la edición en CapCut Pro está disponible como servicio complementario o en packs separados.",
+
+    contactEyebrow: "08 — Contacto",
+    contactTitle: "Hagamos que las cosas <span>pasen.</span>",
+    contactSub: "¿Listo para ahorrar tiempo, mantener el orden y delegar tus operaciones diarias en un aliado remoto confiable? Escríbeme directamente y conversemos cómo puedo apoyar tu negocio.",
+    contactBtnWa: "Contactar por WhatsApp",
+    contactBtnProject: "Hablar de una colaboración",
+    contactBtnServices: "Revisar servicios",
+    contactLocLabel: "Ubicación:",
+    footerLocation: "La Habana, Cuba",
+    footerRoles: "Digital &amp; Business Assistant <b>·</b> Soporte Administrativo <b>·</b> Ventas y Clientes <b>·</b> Gestión Digital",
+    backToTop: "Volver arriba ↑"
+  }
+};
+
+const waMessages = {
+  en: {
+    header: "https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20remote%20support%20for%20my%20business.",
+    hero: "https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20remote%20business%20support.",
+    tierStarter: "https://wa.me/17029641509?text=Hello%20Evian%2C%20I%27m%20interested%20in%20Starter%20Support%20(administrative%20support%20and%20organization).",
+    tierBusiness: "https://wa.me/17029641509?text=Hello%20Evian%2C%20I%27m%20interested%20in%20Business%20Support%20(%2460-%2475%20USD%2Fweek).",
+    tierGrowth: "https://wa.me/17029641509?text=Hello%20Evian%2C%20I%27m%20interested%20in%20Business%20Growth%20Support%20(%2490-%24100%20USD%2Fweek).",
+    contactPrimary: "https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20remote%20support%20for%20my%20business.",
+    contactSecondary: "https://wa.me/5356595366?text=Hello%20Evian%2C%20I%20would%20like%20to%20discuss%20a%20project%20or%20remote%20collaboration.",
+    floating: "https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk."
+  },
+  es: {
+    header: "https://wa.me/17029641509?text=Hola%20Evian%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20sobre%20soporte%20remoto%20para%20mi%20negocio.",
+    hero: "https://wa.me/17029641509?text=Hola%20Evian%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20asistencia%20digital%20remota.",
+    tierStarter: "https://wa.me/17029641509?text=Hola%20Evian%2C%20me%20interesa%20Starter%20Support%20(soporte%20administrativo%20y%20organizaci%C3%B3n).",
+    tierBusiness: "https://wa.me/17029641509?text=Hola%20Evian%2C%20me%20interesa%20Business%20Support%20(%2460-%2475%20USD%2Fsemana).",
+    tierGrowth: "https://wa.me/17029641509?text=Hola%20Evian%2C%20me%20interesa%20Business%20Growth%20Support%20(%2490-%24100%20USD%2Fsemana).",
+    contactPrimary: "https://wa.me/17029641509?text=Hola%20Evian%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20sobre%20soporte%20remoto%20para%20mi%20negocio.",
+    contactSecondary: "https://wa.me/5356595366?text=Hola%20Evian%2C%20quiero%20hablar%20contigo%20sobre%20una%20colaboraci%C3%B3n%20remota.",
+    floating: "https://wa.me/17029641509?text=Hola%20Evian%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar%20contigo."
+  }
+};
+
+let currentLanguage = "en";
+let conversation = englishConversation;
+let currentMsgIndex = 0;
+
+/* WHATSAPP CASE STUDY SIMULATOR */
 const stage = document.querySelector("#chatStage");
 const startButton = document.querySelector('[data-step="0"]');
 const nextButton = document.querySelector("[data-next]");
-let current = 0;
-let currentLanguage = "es";
 
 function addBubble(message) {
+  if (!stage) return;
   const bubble = document.createElement("div");
   bubble.className = `bubble ${message.type}`;
-  bubble.innerHTML = `${message.text}<span class="bubble-meta">${message.time}${message.type === "sent" ? " ✓✓" : ""}</span>`;
+  bubble.appendChild(document.createTextNode(message.text));
+  const meta = document.createElement("span");
+  meta.className = "bubble-meta";
+  meta.textContent = `${message.time}${message.type === "sent" ? " ✓✓" : ""}`;
+  bubble.appendChild(meta);
   stage.appendChild(bubble);
   stage.scrollTop = stage.scrollHeight;
 }
 
 function playNext() {
-  if (current >= conversation.length) {
+  if (!nextButton) return;
+  if (currentMsgIndex >= conversation.length) {
     nextButton.disabled = true;
     nextButton.textContent = currentLanguage === "en" ? "Conversation complete" : "Conversación completa";
     return;
   }
-  addBubble(conversation[current]);
-  current += 1;
-  if (current === conversation.length) {
+  addBubble(conversation[currentMsgIndex]);
+  currentMsgIndex += 1;
+  if (currentMsgIndex === conversation.length) {
     nextButton.textContent = currentLanguage === "en" ? "Completed" : "Finalizado";
   }
 }
 
 if (startButton && nextButton) {
   startButton.addEventListener("click", () => {
-    stage.querySelectorAll(".bubble").forEach((bubble) => bubble.remove());
-    current = 0;
+    stage.querySelectorAll(".bubble").forEach((b) => b.remove());
+    currentMsgIndex = 0;
     startButton.textContent = currentLanguage === "en" ? "Restart" : "Reiniciar";
     nextButton.disabled = false;
     nextButton.textContent = currentLanguage === "en" ? "Next message" : "Siguiente mensaje";
     playNext();
   });
-
   nextButton.addEventListener("click", playNext);
 }
-
-const translations = {
-  es: {
-    navVideos: "Portafolio",
-    navPricing: "Tarifas",
-    navPacks: "Packs",
-    navCalc: "Calculadora",
-    navFaq: "FAQ",
-    navContact: "WhatsApp ↗",
-    available: "Disponible · España, México & Latam",
-    heroTitle: "Edito videos que <span>retienen y venden</span> + gestiono tus redes para traerte clientes.",
-    heroIntro: "Soy <strong>Evian</strong>, Appointment Setter en <strong>Jayson Studios</strong>. No hago videos “bonitos” por hacerlos ni publico por publicar. Cada pieza está diseñada para retener atención, generar mensajes a WhatsApp y cerrar citas.",
-    badgeVolume: "⚡ Producción flexible",
-    badgeSpeed: "⏱️ Entrega mismo día / máx. 24h",
-    badgeRemote: "🌎 100% Remoto",
-    badgeSales: "🎯 Enfoque en ventas",
-    heroWhatsapp: "Hablar por WhatsApp",
-    heroPortfolio: "Ver portafolio",
-    statsDelivery: "Entrega mismo día<br />o máximo 24h",
-    statsSoftware: "Edición vertical<br />de alta retención",
-    statsSetter: "Mentalidad<br />Appointment Setter",
-    locationText: "La Habana, Cuba",
-    ageText: "años · Alto rendimiento",
-    videosEyebrow: "01 — Portafolio Vertical 9:16 + Timeline",
-    videosTitle: "Reels por nicho,<br /><span>editados en CapCut Pro.</span>",
-    videosNote: "Haz clic en cualquier reel para reproducirlo en pantalla completa",
-    timelineSub: "Estructura optimizada para frenar el scroll y convertir en WhatsApp",
-    track1: "V1 · Hook & Cortes",
-    clipHook: "Hook 0–3s",
-    clipPain: "Dolor / Problema",
-    clipValue: "Prueba / Ritmo",
-    clipCta: "CTA WhatsApp",
-    track2: "T1 · Subtítulos",
-    clipSubs: "Subtítulos dinámicos + palabras clave resaltadas",
-    track3: "A1 · SFX & Color",
-    clipColor: "Corrección de color + B-Roll",
-    cat1Title: "Clínicas Dentales y Estéticas",
-    cat1Desc: "Retención basada en autoridad médica y confianza visual: gancho inicial directo al tratamiento, transiciones limpias y cierre enfocado en agendar valoración por WhatsApp.",
-    badgeNew: "NUEVO REEL",
-    video5Title: "Clínica Dental CDMX — Captación",
-    video5Desc: "Reel vertical para clínica dental en Ciudad de México: ritmo ágil, subtítulos dinámicos y enfoque en generar confianza y citas por WhatsApp.",
-    video3Title: "Clínica Anna Lasuta Frolova",
-    video3Desc: "Vídeo premium para elevar la imagen de la Clínica Anna Lasuta Frolova: edición cuidada, composición elegante y narrativa enfocada en confianza médica.",
-    cat2Title: "Coaches & Infoproductores",
-    cat2Desc: "Ritmo rápido con subtítulos de alto contraste y énfasis en objeciones para filtrar prospectos cualificados antes de la llamada.",
-    video2Tag: "Appointment Setter · Mi Camino",
-    video2Title: "Appointment Setter · Mi Camino",
-    video2Desc: "Mi camino como Appointment Setter: disciplina, ventas y resultados. De cero a agendar citas de alto valor con estrategia, constancia y foco en conversión.",
-    cat3Title: "Barberías",
-    cat3Desc: "Cortes sincronizados al beat, diseño sonoro (SFX) y estética urbana dinámica que retiene hasta el resultado final del corte.",
-    video4Tag: "Luna Diagnostic · Cardiovascular",
-    video4Title: "Luna Diagnostic · Cardiovascular",
-    video4Desc: "Campaña cardiovascular para Luna Diagnostic: hook emocional sobre el corazón y la urgencia de cuidarlo a tiempo. Edición enfocada en retención, subtítulos dinámicos y ritmo ágil para que el mensaje médico llegue hasta el final.",
-    cat4Title: "Negocios Locales",
-    cat4Desc: "Presentación clara de instalaciones, propuesta de valor y llamada a la acción directa para atraer clientes de tu ciudad.",
-    video1Tag: "Luna Diagnostic · Salud Preventiva",
-    video1Title: "Luna Diagnostic · Salud Preventiva",
-    video1Desc: "Campaña para Luna Diagnostic: metáfora visual de un edificio colapsando para representar lo que le pasa a tu cuerpo cuando no te cuidas. Edición de alto impacto con ritmo, gancho visual y mensaje claro para concientizar sobre salud preventiva.",
-    editedCapcut: "Editado en CapCut Pro",
-    proofEyebrow: "02 — Prueba Social Verificada",
-    proofTitle: "Clientes y creadores que<br /><span>han confiado en mi trabajo.</span>",
-    proofNote: "Resultados reales en Setting, Redes y Edición",
-    proofMet1: "Entrega en mismo día",
-    proofMet2: "Atención de leads",
-    proofMet3: "Adaptación al estilo del cliente",
-    proofCard1Title: "Reunión agendada desde lead en frío",
-    proofCard1Desc: "Prospección, manejo de objeción de agenda y cierre de llamada confirmada en Google Meet para clínica estética.",
-    proofCard2Quote: "“Evian forma parte del equipo de Appointment Setting & SDR en Jayson Studios, prospectando y calificando leads para clínicas estéticas con disciplina y foco en agenda.”",
-    proofCard3Desc: "Experiencia previa gestionando las redes de <strong>Luna Diagnostic Imaging</strong> y trabajando con marcas como Clínica Anna Lasuta Frolova.",
-    proofUpcomingTitle: "📸 Próximamente: capturas reales de clientes",
-    proofUpcomingSub: "Espacio reservado para nuevas capturas de feedback y resultados semanales de edición.",
-    pricingEyebrow: "03 — Servicios y Precios Semanales",
-    pricingTitle: "Planes semanales claros<br /><span>para escalar sin ataduras.</span>",
-    pricingNote: "Edición exclusivamente en CapCut Pro",
-    blockAStar: "PLAN ESTRELLA",
-    blockATier: "Bloque A · Edición de Video (CapCut Pro)",
-    blockASub: "Video individual (muestra): <strong>$15 USD</strong> · Plan Semanal incluye TODOS los videos que necesites para tu semana (Reels / TikTok / Shorts).",
-    blockAF1: "Hook visual/sonoro, subtítulos dinámicos, animaciones, SFX y color",
-    blockAF2: "Edición profesional 100% en CapCut Pro",
-    blockAF3: "Entrega el mismo día (máximo 1 día si es muy exigente)",
-    blockAF4: "Nota: si el volumen es excesivo o la edición muy compleja, se ajusta la tarifa",
-    planCta: "Elegir Bloque A ↗",
-    blockBTier: "Bloque B · Community Manager Integral",
-    blockBSub: "Gestión completa de todas tus redes sociales enfocada a captación.",
-    blockBF1: "Publicar videos y posts en todas tus redes",
-    blockBF2: "Diseño de piezas en Canva + copys persuasivos",
-    blockBF3: "Respuesta a mensajes/comentarios, atención de llamadas y leads",
-    blockBF4: "Creación de contenido si me lo indican",
-    planCtaB: "Elegir Bloque B ↗",
-    blockCTier: "Bloque C · Plan Completo Semanal",
-    blockCSub: "Video + Community Manager juntos con ahorro semanal directo.",
-    blockCF1: "Todo lo incluido en el Bloque A (Edición CapCut Pro)",
-    blockCF2: "Todo lo incluido en el Bloque B (Community Manager + Leads)",
-    blockCF3: "Delega edición, publicación y atención de prospectos en un solo lugar",
-    blockCF4: "Ahorro directo frente a contratar ambos por separado",
-    planCtaC: "Elegir Bloque C ↗",
-    trialTitle: "🎬 Prueba inicial",
-    trialText: "1 video muestra con material del cliente (según calificación).",
-    paymentTitle: "💳 Métodos de pago",
-    paymentText: "PayPal o USDT (Binance TRC20/BEP20).",
-    packsEyebrow: "04 — Packs por Volumen",
-    packsTitle: "Compra por volumen,<br /><span>baja el costo por video.</span>",
-    packsNote: "Acumulables dentro del mismo mes",
-    packUnit1: "video",
-    packUnit: "videos",
-    pack1Note: "Ideal para validar estilo y ritmo",
-    packCta: "Solicitar Pack 01 ↗",
-    packCta2: "Solicitar Pack 02 ↗",
-    packCta3: "Solicitar Pack 03 ↗",
-    packCta4: "Solicitar Pack 04 ↗",
-    packsFootnote: "📌 Los packs son acumulables dentro del mismo mes. Si necesitas más de 20 videos, escríbeme para un plan personalizado.",
-    calcEyebrow: "05 — Calculadora Interactiva",
-    calcTitle: "Calcula tu presupuesto<br /><span>en segundos.</span>",
-    calcDesc: "Selecciona cuántos videos necesitas por semana y descubre automáticamente la tarifa estimada o el pack más conveniente.",
-    calcLabel: "Videos que necesitas por semana:",
-    calcCta: "Contratar este cálculo ↗",
-    processEyebrow: "06 — Proceso de Trabajo",
-    processTitle: "Sin reuniones eternas.<br /><span>Así trabajamos en 3 pasos.</span>",
-    step1Title: "Brief y material",
-    step1Desc: "Me cuentas qué vendes y a quién quieres atraer. Me envías tus clips crudos, referencias o guion por WhatsApp/Drive, o si prefieres yo te ayudo a armarlo. Sin reuniones eternas ni complicaciones.",
-    step2Title: "Edición estratégica (Mismo día / máx. 24h)",
-    step2Desc: "Transformo tu material en piezas verticales con CapCut Pro: gancho en los primeros segundos, subtítulos dinámicos, ritmo ágil y corrección de color. Si contratas Community Manager, diseño también tus posts en Canva y redacto los textos.",
-    step3Title: "Entrega y optimización",
-    step3Desc: "Recibes tus piezas listas para publicar el mismo día (o máximo en 1 día si es muy exigente). Si gestiono tus redes, yo mismo publico, respondo mensajes y doy seguimiento a los interesados para que no se te escape ningún cliente.",
-    aboutEyebrow: "07 — Perfil & Trayectoria",
-    aboutTitle: "Soy Evian Fernández Cabrera.",
-    englishSkill: "Inglés — Intermedio",
-    aboutDescription: "Tengo 18 años y vivo en La Habana, Cuba 🇨🇺. Detrás de <strong>Lead It To Me</strong> hay una idea simple: ayudar a los negocios a convertir conversaciones en oportunidades reales. Hoy trabajo como appointment setter y SDR en <strong>Jayson Studios</strong>, una agencia de marketing digital que ayuda a clínicas estéticas a captar más clientes con Meta y publicidad. Mi trabajo consiste en prospectar, filtrar a los interesados y agendar reuniones calificadas para que el equipo hable solo con personas con interés real.",
-    aboutDescription2: "Además del setting, edito vídeos exclusivamente con <strong>CapCut Pro</strong>: Reels, TikToks, Shorts y piezas dinámicas orientadas a retención y ventas. También gestiono redes sociales con diseño en Canva y copywriting persuasivo.",
-    aboutDescription3: "Empecé vendiendo y promocionando electrodomésticos durante un año y, después, gestioné las redes de <strong>Luna Diagnostic Imaging</strong>. Me define la disciplina (entreno boxeo y calistenia) y el hambre de cumplir cada entrega sin excusas.",
-    settingEyebrow: "08 — Caso de setting real",
-    settingTitle: "De un lead frío<br /><span>a una reunión agendada.</span>",
-    settingDescription: "Conversación real adaptada para mostrar por qué entiendo lo que necesita un negocio: diagnóstico inicial, identificación del problema, manejo de objeciones y cierre de agenda.",
-    fact1: "etapas clave",
-    fact2: "reunión cerrada",
-    fact3: "días de estrategia",
-    clientName: "Cliente",
-    onlineStatus: "conectado",
-    chatStart: "Iniciar conversación",
-    chatNext: "Siguiente mensaje",
-    faqEyebrow: "09 — Preguntas Frecuentes",
-    faqTitle: "Respuestas rápidas<br /><span>antes de empezar.</span>",
-    faq1Q: "¿Cuánto tardas en entregar?",
-    faq1A: "Mismo día o máximo 24h para formato corto.",
-    faq2Q: "¿Puedo pedir cambios?",
-    faq2A: "Sí, incluyo revisiones hasta que quede como lo imaginaste.",
-    faq3Q: "¿Cómo pago?",
-    faq3A: "PayPal o USDT (Binance TRC20/BEP20).",
-    faq4Q: "¿Trabajas con clientes fuera de Cuba?",
-    faq4A: "Sí, 100% remoto para España, México y Latam.",
-    hungerText: "Tengo 18 años y hambre de sobra. No empecé con contactos ni con recursos, empecé con ganas. Cada mensaje que envío, cada vídeo que edito y cada «no» que recibo me acercan a lo que quiero construir. No espero la oportunidad perfecta: la busco, la provoco y la trabajo hasta que se convierte en resultado.",
-    hungerStrong: "El que tiene hambre termina comiendo.",
-    contactEyebrow: "10 — El siguiente paso",
-    contactTitle: "¿Listo para convertir visitas<br /><span>en mensajes y citas reales?</span>",
-    contactSub: "Escríbeme directo por WhatsApp. Cuéntame sobre tu negocio y definimos tu plan semanal, pack o prueba inicial hoy mismo.",
-    contactUs: "WhatsApp +1 (702) 964-1509",
-    floatingContact: "WhatsApp",
-    footerLocation: "La Habana, Cuba",
-    backToTop: "Volver arriba ↑"
-  },
-  en: {
-    navVideos: "Portfolio",
-    navPricing: "Pricing",
-    navPacks: "Packs",
-    navCalc: "Calculator",
-    navFaq: "FAQ",
-    navContact: "WhatsApp ↗",
-    available: "Available · Spain, Mexico & Latam",
-    heroTitle: "I edit videos that <span>retain &amp; sell</span> + manage your socials to bring you clients.",
-    heroIntro: "I'm <strong>Evian</strong>, Appointment Setter at <strong>Jayson Studios</strong>. I don't edit just to look pretty or post for the sake of posting. Every piece is engineered to hold attention, spark WhatsApp messages, and close appointments.",
-    badgeVolume: "⚡ Flexible output",
-    badgeSpeed: "⏱️ Same-day / max 24h delivery",
-    badgeRemote: "🌎 100% Remote",
-    badgeSales: "🎯 Sales-focused",
-    heroWhatsapp: "Chat on WhatsApp",
-    heroPortfolio: "View portfolio",
-    statsDelivery: "Same-day delivery<br />or max 24h",
-    statsSoftware: "High-retention<br />vertical editing",
-    statsSetter: "Appointment Setter<br />mindset",
-    locationText: "Havana, Cuba",
-    ageText: "years old · High performance",
-    videosEyebrow: "01 — 9:16 Vertical Portfolio + Timeline",
-    videosTitle: "Reels by niche,<br /><span>edited in CapCut Pro.</span>",
-    videosNote: "Click any reel to watch in full screen",
-    timelineSub: "Structured to stop the scroll and convert on WhatsApp",
-    track1: "V1 · Hook & Cuts",
-    clipHook: "Hook 0–3s",
-    clipPain: "Pain / Problem",
-    clipValue: "Proof / Pacing",
-    clipCta: "WhatsApp CTA",
-    track2: "T1 · Captions",
-    clipSubs: "Dynamic captions + highlighted keywords",
-    track3: "A1 · SFX & Color",
-    clipColor: "Color grading + B-Roll",
-    cat1Title: "Dental & Aesthetic Clinics",
-    cat1Desc: "Retention built on medical authority and visual trust: direct hook into the treatment, clean transitions, and a clear CTA to book on WhatsApp.",
-    badgeNew: "NEW REEL",
-    video5Title: "CDMX Dental Clinic — Lead Gen",
-    video5Desc: "Vertical reel crafted for a dental clinic in Mexico City: fast pacing, dynamic captions, and focused on trust and WhatsApp bookings.",
-    video3Title: "Anna Lasuta Frolova Clinic",
-    video3Desc: "Premium video designed to elevate the image of Anna Lasuta Frolova Clinic: refined editing, elegant framing, and medical trust.",
-    cat2Title: "Coaches & Info-products",
-    cat2Desc: "Fast pacing with high-contrast captions and objection handling to qualify prospects before they book a call.",
-    video2Tag: "Appointment Setter · My Journey",
-    video2Title: "Appointment Setter · My Journey",
-    video2Desc: "My journey as an Appointment Setter: discipline, sales, and results. Going from zero to booking high-value calls with strategy, consistency, and conversion focus.",
-    cat3Title: "Barbershops",
-    cat3Desc: "Beat-synced cuts, crisp SFX sound design, and dynamic urban pacing that holds viewers until the final reveal.",
-    video4Tag: "Luna Diagnostic · Cardiovascular",
-    video4Title: "Luna Diagnostic · Cardiovascular",
-    video4Desc: "Cardiovascular campaign for Luna Diagnostic: emotional hook about heart health and the urgency of caring for it in time. Edited for retention with dynamic captions and fast pacing.",
-    cat4Title: "Local Businesses",
-    cat4Desc: "Clear showcase of facilities, value proposition, and direct call-to-action to bring in local clients.",
-    video1Tag: "Luna Diagnostic · Preventive Health",
-    video1Title: "Luna Diagnostic · Preventive Health",
-    video1Desc: "Campaign for Luna Diagnostic: visual metaphor of a collapsing building showing what happens to your body when neglected. High-impact editing with strong hook, pacing, and clear preventive health messaging.",
-    editedCapcut: "Edited in CapCut Pro",
-    proofEyebrow: "02 — Verified Social Proof",
-    proofTitle: "Clients and creators who<br /><span>have trusted my work.</span>",
-    proofNote: "Real results across Setting, Social Media & Editing",
-    proofMet1: "Same-day delivery",
-    proofMet2: "Lead handling",
-    proofMet3: "Adapted to client style",
-    proofCard1Title: "Meeting booked from a cold lead",
-    proofCard1Desc: "Prospecting, calendar objection handling, and confirmed Google Meet call for an aesthetic clinic.",
-    proofCard2Quote: "“Evian is part of the Appointment Setting & SDR team at Jayson Studios, prospecting and qualifying leads for aesthetic clinics with discipline and focus.”",
-    proofCard3Desc: "Prior experience managing social media for <strong>Luna Diagnostic Imaging</strong> and working with brands like Anna Lasuta Frolova Clinic.",
-    proofUpcomingTitle: "📸 Coming soon: real client screenshots",
-    proofUpcomingSub: "Space reserved for upcoming client feedback screenshots and weekly editing results.",
-    pricingEyebrow: "03 — Weekly Services & Pricing",
-    pricingTitle: "Clear weekly plans<br /><span>to scale with zero lock-in.</span>",
-    pricingNote: "Edited exclusively in CapCut Pro",
-    blockAStar: "STAR PLAN",
-    blockATier: "Block A · Video Editing (CapCut Pro)",
-    blockASub: "Single sample video: <strong>$15 USD</strong> · Weekly Plan includes ALL the videos you need for your week (Reels / TikTok / Shorts).",
-    blockAF1: "Visual/audio hook, dynamic captions, animations, SFX & color",
-    blockAF2: "Professional editing 100% in CapCut Pro",
-    blockAF3: "Same-day delivery (max 1 day if very demanding)",
-    blockAF4: "Note: if volume is excessive or editing is very complex, the rate is adjusted",
-    planCta: "Choose Block A ↗",
-    blockBTier: "Block B · Full Community Manager",
-    blockBSub: "Complete management of all your social channels focused on lead generation.",
-    blockBF1: "Publish videos and posts across all your channels",
-    blockBF2: "Canva post design + persuasive copywriting",
-    blockBF3: "Reply to DMs/comments, handle calls and leads",
-    blockBF4: "Content creation if requested",
-    planCtaB: "Choose Block B ↗",
-    blockCTier: "Block C · Complete Weekly Plan",
-    blockCSub: "Video + Community Manager together with direct weekly savings.",
-    blockCF1: "Everything included in Block A (CapCut Pro Editing)",
-    blockCF2: "Everything included in Block B (Community Manager + Leads)",
-    blockCF3: "Delegate editing, posting, and lead follow-up in one place",
-    blockCF4: "Direct savings compared to hiring both separately",
-    planCtaC: "Choose Block C ↗",
-    trialTitle: "🎬 Initial trial",
-    trialText: "1 sample video using client footage (subject to qualification).",
-    paymentTitle: "💳 Payment methods",
-    paymentText: "PayPal or USDT (Binance TRC20/BEP20).",
-    packsEyebrow: "04 — Volume Packs",
-    packsTitle: "Buy by volume,<br /><span>lower your cost per video.</span>",
-    packsNote: "Stackable within the same month",
-    packUnit1: "video",
-    packUnit: "videos",
-    pack1Note: "Ideal for testing style and pacing",
-    packCta: "Request Pack 01 ↗",
-    packCta2: "Request Pack 02 ↗",
-    packCta3: "Request Pack 03 ↗",
-    packCta4: "Request Pack 04 ↗",
-    packsFootnote: "📌 Packs are stackable within the same month. If you need more than 20 videos, message me for a custom plan.",
-    calcEyebrow: "05 — Interactive Calculator",
-    calcTitle: "Estimate your budget<br /><span>in seconds.</span>",
-    calcDesc: "Select how many videos you need per week to automatically see your estimated rate or best pack.",
-    calcLabel: "Videos you need per week:",
-    calcCta: "Book this estimate ↗",
-    processEyebrow: "06 — Workflow",
-    processTitle: "No endless meetings.<br /><span>How we work in 3 steps.</span>",
-    step1Title: "Brief & footage",
-    step1Desc: "Tell me what you sell and who you want to attract. Send your raw clips, references, or script via WhatsApp/Drive, or I can help you structure it. No endless meetings.",
-    step2Title: "Strategic editing (Same day / max 24h)",
-    step2Desc: "I turn your footage into vertical videos with CapCut Pro: strong hook in the first seconds, dynamic captions, snappy pacing, and color grading. If you book Community Manager, I also design Canva posts and write copy.",
-    step3Title: "Delivery & optimization",
-    step3Desc: "You get ready-to-post videos the same day (or max 1 day if very demanding). If I manage your socials, I publish, reply to messages, and follow up with leads so no client slips away.",
-    aboutEyebrow: "07 — Profile & Background",
-    aboutTitle: "I'm Evian Fernández Cabrera.",
-    englishSkill: "English — Intermediate",
-    aboutDescription: "I'm 18 years old and live in Havana, Cuba 🇨🇺. Behind <strong>Lead It To Me</strong> is a simple idea: help businesses turn conversations into real opportunities. I currently work as an appointment setter and SDR at <strong>Jayson Studios</strong>, a digital marketing agency helping aesthetic clinics attract more clients through Meta ads. I prospect, qualify leads, and book meetings so the team only speaks with genuinely interested prospects.",
-    aboutDescription2: "Alongside setting, I edit videos exclusively with <strong>CapCut Pro</strong>: Reels, TikToks, Shorts, and dynamic content built for retention and sales. I also manage social media with Canva design and persuasive copywriting.",
-    aboutDescription3: "I started selling and promoting appliances for a year, and later managed social media for <strong>Luna Diagnostic Imaging</strong>. Discipline defines me (I train boxing and calisthenics) along with the drive to deliver every single time.",
-    settingEyebrow: "08 — Real setting case",
-    settingTitle: "From a cold lead<br /><span>to a scheduled meeting.</span>",
-    settingDescription: "Adapted real conversation showing why I understand what a business needs: initial diagnosis, problem discovery, objection handling, and booking.",
-    fact1: "key stages",
-    fact2: "booked meeting",
-    fact3: "days strategy",
-    clientName: "Client",
-    onlineStatus: "online",
-    chatStart: "Start conversation",
-    chatNext: "Next message",
-    faqEyebrow: "09 — Frequently Asked Questions",
-    faqTitle: "Quick answers<br /><span>before we start.</span>",
-    faq1Q: "How fast do you deliver?",
-    faq1A: "Same day or maximum 24h for short-form videos.",
-    faq2Q: "Can I request revisions?",
-    faq2A: "Yes, I include revisions until it matches what you envisioned.",
-    faq3Q: "How do I pay?",
-    faq3A: "PayPal or USDT (Binance TRC20/BEP20).",
-    faq4Q: "Do you work with clients outside Cuba?",
-    faq4A: "Yes, 100% remote for Spain, Mexico, and Latam.",
-    hungerText: "I'm 18 and full of hunger. I did not start with connections or resources; I started with drive. Every message I send, every video I edit, and every “no” I receive brings me closer to what I want to build. I don't wait for the perfect opportunity: I find it, create it, and work it until it becomes a result.",
-    hungerStrong: "Those who are hungry eventually eat.",
-    contactEyebrow: "10 — Next step",
-    contactTitle: "Ready to turn views<br /><span>into messages and booked calls?</span>",
-    contactSub: "Message me directly on WhatsApp. Tell me about your business and let's set up your weekly plan, pack, or sample today.",
-    contactUs: "WhatsApp +1 (702) 964-1509",
-    floatingContact: "WhatsApp",
-    footerLocation: "Havana, Cuba",
-    backToTop: "Back to top ↑"
-  }
-};
 
 /* INTERACTIVE VIDEO BUDGET CALCULATOR */
 const rangeInput = document.querySelector("#videoCountRange");
@@ -423,67 +781,83 @@ function updateCalculator(rawQty) {
   let waMessage = "";
 
   if (qty === 1) {
-    badge = isEn ? "PACK 01 · QUALITY TEST" : "PACK 01 · PRUEBA DE CALIDAD";
+    badge = isEn ? "PACK 01 · SAMPLE" : "PACK 01 · MUESTRA";
     priceText = "$15";
     periodText = "USD";
     breakdown = isEn
       ? "$15 USD per video · Same-day / max 24h delivery"
-      : "$15 USD por video · Entrega mismo día / máx. 24h";
-    waMessage = `Hola Evian, calculé 1 video ($15 USD - Pack 01 Prueba de Calidad) y quiero contratar este cálculo.`;
+      : "$15 USD por vídeo · Entrega mismo día / máx. 24h";
+    waMessage = isEn
+      ? "Hello Evian, I calculated 1 video ($15 USD - Pack 01 Sample) and would like to book it."
+      : "Hola Evian, calculé 1 vídeo ($15 USD - Pack 01 Muestra) y quiero consultarlo.";
   } else if (qty < 5) {
     const total = qty * 15;
-    badge = isEn ? "INDIVIDUAL RATE (OR WEEKLY PLAN $65)" : "TARIFA INDIVIDUAL (O PLAN SEMANAL $65)";
+    badge = isEn ? "INDIVIDUAL RATE (OR $65 WEEKLY PLAN)" : "TARIFA INDIVIDUAL (O PLAN SEMANAL $65)";
     priceText = `$${total}`;
     breakdown = isEn
-      ? `$15 USD/video · Tip: For $65/week you get 5 videos or the Weekly Plan`
-      : `$15 USD/video · Tip: Por $65/sem tienes 5 videos o el Plan Semanal`;
-    waMessage = `Hola Evian, calculé ${qty} videos por semana ($${total} USD) y quiero contratar este cálculo.`;
+      ? "$15 USD/video · Tip: For $65/week you can choose Pack 02 or Weekly Plan"
+      : "$15 USD/vídeo · Consejo: por $65/sem tienes 5 vídeos o el Plan Semanal";
+    waMessage = isEn
+      ? `Hello Evian, I calculated ${qty} videos per week ($${total} USD) and would like to discuss it.`
+      : `Hola Evian, calculé ${qty} vídeos por semana ($${total} USD) y quiero consultarlo.`;
   } else if (qty === 5) {
     badge = isEn ? "PACK 02 · CREATOR / WEEKLY PLAN" : "PACK 02 · CREATOR / PLAN SEMANAL";
     priceText = "$65";
     breakdown = isEn
       ? "$13 USD per video · Same-day / max 24h delivery"
-      : "$13 USD por video · Entrega mismo día / máx. 24h";
-    waMessage = `Hola Evian, calculé 5 videos por semana ($65 USD - Pack 02 Creator) y quiero contratar este cálculo.`;
+      : "$13 USD por vídeo · Entrega mismo día / máx. 24h";
+    waMessage = isEn
+      ? "Hello Evian, I calculated 5 videos per week ($65 USD - Pack 02 Creator) and would like to book it."
+      : "Hola Evian, calculé 5 vídeos por semana ($65 USD - Pack 02 Creator) y quiero consultarlo.";
   } else if (qty < 10) {
     const total = qty * 13;
     badge = isEn ? "CREATOR TIER ($13/VIDEO)" : "TARIFA CREATOR ($13 C/U)";
     priceText = `$${total}`;
     breakdown = isEn
-      ? `$13 USD per video · Or ask for the $65/week Weekly Editing Plan`
-      : `$13 USD por video · O consulta el Plan Semanal de Edición ($65/sem)`;
-    waMessage = `Hola Evian, calculé ${qty} videos por semana ($${total} USD) y quiero contratar este cálculo.`;
+      ? "$13 USD per video · Or ask about the $65/week Weekly Editing Plan"
+      : "$13 USD por vídeo · O consulta el Plan Semanal de Edición ($65/sem)";
+    waMessage = isEn
+      ? `Hello Evian, I calculated ${qty} videos per week ($${total} USD) and would like to discuss it.`
+      : `Hola Evian, calculé ${qty} vídeos por semana ($${total} USD) y quiero consultarlo.`;
   } else if (qty === 10) {
-    badge = isEn ? "PACK 03 · PRO" : "PACK 03 · PRO";
+    badge = "PACK 03 · PRO";
     priceText = "$120";
     breakdown = isEn
       ? "$12 USD per video · Stackable within the same month"
-      : "$12 USD por video · Acumulable dentro del mismo mes";
-    waMessage = `Hola Evian, calculé 10 videos por semana ($120 USD - Pack 03 PRO) y quiero contratar este cálculo.`;
+      : "$12 USD por vídeo · Acumulable dentro del mismo mes";
+    waMessage = isEn
+      ? "Hello Evian, I calculated 10 videos ($120 USD - Pack 03 PRO) and would like to book it."
+      : "Hola Evian, calculé 10 vídeos ($120 USD - Pack 03 PRO) y quiero consultarlo.";
   } else if (qty < 20) {
     const total = qty * 12;
     badge = isEn ? "PRO TIER ($12/VIDEO)" : "TARIFA PRO ($12 C/U)";
     priceText = `$${total}`;
     breakdown = isEn
-      ? "$12 USD per video · Same-day / max 24h workflow"
-      : "$12 USD por video · Flujo ágil en CapCut Pro";
-    waMessage = `Hola Evian, calculé ${qty} videos por semana ($${total} USD) y quiero contratar este cálculo.`;
+      ? "$12 USD per video · CapCut Pro workflow"
+      : "$12 USD por vídeo · Flujo en CapCut Pro";
+    waMessage = isEn
+      ? `Hello Evian, I calculated ${qty} videos ($${total} USD) and would like to discuss it.`
+      : `Hola Evian, calculé ${qty} vídeos ($${total} USD) y quiero consultarlo.`;
   } else if (qty === 20) {
-    badge = isEn ? "PACK 04 · MASTER" : "PACK 04 · MASTER";
+    badge = "PACK 04 · MASTER";
     priceText = "$220";
     periodText = "USD";
     breakdown = isEn
       ? "$11 USD per video · Stackable within the same month"
-      : "$11 USD por video · Acumulable dentro del mismo mes";
-    waMessage = `Hola Evian, calculé 20 videos ($220 USD - Pack 04 Master) y quiero contratar este cálculo.`;
+      : "$11 USD por vídeo · Acumulable dentro del mismo mes";
+    waMessage = isEn
+      ? "Hello Evian, I calculated 20 videos ($220 USD - Pack 04 Master) and would like to book it."
+      : "Hola Evian, calculé 20 vídeos ($220 USD - Pack 04 Master) y quiero consultarlo.";
   } else {
-    badge = isEn ? "CUSTOM VOLUME PLAN (+20 VIDEOS)" : "PLAN PERSONALIZADO (+20 VIDEOS)";
+    badge = isEn ? "CUSTOM VOLUME PLAN (+20 VIDEOS)" : "PLAN PERSONALIZADO (+20 VÍDEOS)";
     priceText = isEn ? "Custom" : "A medida";
     periodText = "USD";
     breakdown = isEn
-      ? "From $11 USD/video · Message me for a custom high-volume quote"
-      : "Desde $11 USD/video · Escríbeme para cotizar tu volumen";
-    waMessage = `Hola Evian, necesito ${qty} videos por semana (más de 20 videos) y quiero cotizar un plan personalizado.`;
+      ? "From $11 USD/video · Message me for a custom quote"
+      : "Desde $11 USD/vídeo · Escríbeme para cotizar tu volumen";
+    waMessage = isEn
+      ? `Hello Evian, I need ${qty} videos per week (+20 videos) and would like a custom quote.`
+      : `Hola Evian, necesito ${qty} vídeos por semana (más de 20 vídeos) y quiero cotizar un plan personalizado.`;
   }
 
   calcRecommendation.textContent = badge;
@@ -501,106 +875,162 @@ if (rangeInput && numberInput) {
   });
 }
 
-const languageToggle = document.querySelector(".language-toggle");
+/* LANGUAGE SWITCHER (EN PRIMARY / ES SECONDARY) */
+const languageToggle = document.querySelector("#languageToggle");
 
 function applyLanguage(language) {
-  currentLanguage = language;
-  document.documentElement.lang = language;
-  conversation = language === "en" ? englishConversation : spanishConversation;
+  const dict = translations[language] || translations.en;
+  currentLanguage = language === "es" ? "es" : "en";
+  document.documentElement.lang = currentLanguage;
+  document.title = dict.pageTitle;
+
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute("content", dict.pageMetaDesc);
+
+  conversation = currentLanguage === "en" ? englishConversation : spanishConversation;
   if (stage) {
-    stage.querySelectorAll(".bubble").forEach((bubble) => bubble.remove());
+    stage.querySelectorAll(".bubble").forEach((b) => b.remove());
   }
-  current = 0;
+  currentMsgIndex = 0;
   if (startButton && nextButton) {
-    startButton.textContent = translations[language].chatStart;
-    nextButton.textContent = translations[language].chatNext;
+    startButton.textContent = dict.chatStart;
+    nextButton.textContent = dict.chatNext;
     nextButton.disabled = true;
   }
-  document.querySelectorAll("[data-i18n]").forEach((element) => {
-    const key = element.dataset.i18n;
-    if (translations[language][key]) {
-      element.innerHTML = translations[language][key];
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.dataset.i18n;
+    if (dict[key] !== undefined) {
+      el.innerHTML = dict[key];
     }
   });
-  document.querySelectorAll("[data-lang]").forEach((element) => {
-    element.classList.toggle("active", element.dataset.lang === language);
+
+  document.querySelectorAll("[data-lang]").forEach((el) => {
+    el.classList.toggle("active", el.dataset.lang === currentLanguage);
   });
+
+  document.querySelectorAll("[data-wa-link]").forEach((el) => {
+    const key = el.dataset.waLink;
+    if (waMessages[currentLanguage][key]) {
+      el.setAttribute("href", waMessages[currentLanguage][key]);
+    }
+  });
+
   if (languageToggle) {
-    languageToggle.setAttribute("aria-label", language === "es" ? "Switch to English" : "Cambiar a español");
+    languageToggle.setAttribute(
+      "aria-label",
+      currentLanguage === "en" ? "Cambiar a español" : "Switch to English"
+    );
   }
+
   if (numberInput) {
     updateCalculator(numberInput.value);
   }
-  localStorage.setItem("portfolio-language", language);
+
+  localStorage.setItem("portfolio-language", currentLanguage);
 }
 
 if (languageToggle) {
   languageToggle.addEventListener("click", () => {
-    applyLanguage(currentLanguage === "es" ? "en" : "es");
+    applyLanguage(currentLanguage === "en" ? "es" : "en");
   });
 }
 
-const savedLanguage = localStorage.getItem("portfolio-language");
-applyLanguage(savedLanguage === "en" ? "en" : "es");
+/* MOBILE NAVIGATION DRAWER */
+const menuToggle = document.querySelector("#menuToggle");
+const siteNav = document.querySelector("#siteNav");
+
+function closeMenu() {
+  if (!menuToggle || !siteNav) return;
+  siteNav.classList.remove("open");
+  menuToggle.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", currentLanguage === "en" ? "Open menu" : "Abrir menú");
+}
+
+if (menuToggle && siteNav) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = siteNav.classList.toggle("open");
+    menuToggle.classList.toggle("open", isOpen);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen
+        ? (currentLanguage === "en" ? "Close menu" : "Cerrar menú")
+        : (currentLanguage === "en" ? "Open menu" : "Abrir menú")
+    );
+  });
+
+  siteNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!siteNav.contains(e.target) && !menuToggle.contains(e.target)) {
+      closeMenu();
+    }
+  });
+}
+
+/* PORTFOLIO CATEGORY FILTERS */
+const filterButtons = document.querySelectorAll(".filter-btn");
+const portfolioItems = document.querySelectorAll(".portfolio-item");
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const filter = btn.dataset.filter;
+    filterButtons.forEach((b) => {
+      const isActive = b === btn;
+      b.classList.toggle("active", isActive);
+      b.setAttribute("aria-selected", String(isActive));
+    });
+    portfolioItems.forEach((item) => {
+      const show = filter === "all" || item.dataset.category === filter;
+      item.classList.toggle("hidden", !show);
+    });
+  });
+});
 
 /* SCROLL REVEAL */
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 if (!prefersReducedMotion && "IntersectionObserver" in window) {
-  const observer = new IntersectionObserver(
+  const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
         entry.target.classList.add("in-view");
-        observer.unobserve(entry.target);
+        revealObserver.unobserve(entry.target);
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.1 }
   );
-
-  document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
 } else {
   document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in-view"));
 }
 
-/* SUBTLE 3D TILT ON CARDS */
-if (!prefersReducedMotion && window.matchMedia("(hover: hover)").matches) {
-  document.querySelectorAll(".tilt-card").forEach((card) => {
-    card.addEventListener("pointermove", (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width - 0.5;
-      const y = (e.clientY - rect.top) / rect.height - 0.5;
-      card.style.setProperty("--rx", `${(-y * 4.5).toFixed(2)}deg`);
-      card.style.setProperty("--ry", `${(x * 4.5).toFixed(2)}deg`);
-    });
-    card.addEventListener("pointerleave", () => {
-      card.style.setProperty("--rx", "0deg");
-      card.style.setProperty("--ry", "0deg");
-    });
-  });
-}
-
-/* 9:16 REEL HOVER PREVIEW + LIGHTBOX MODAL */
-const modal = document.querySelector("#videoModal");
+/* VIDEO REEL HOVER PREVIEW & LIGHTBOX MODAL */
+const videoModal = document.querySelector("#videoModal");
 const modalVideo = document.querySelector("#modalVideo");
 const modalTitle = document.querySelector("#modalTitle");
 
 function openReelModal(src, title) {
-  if (!modal || !modalVideo) return;
-  modalTitle.textContent = title;
+  if (!videoModal || !modalVideo) return;
+  if (modalTitle) modalTitle.textContent = title;
   modalVideo.src = src;
-  modal.classList.add("open");
-  modal.setAttribute("aria-hidden", "false");
+  videoModal.classList.add("open");
+  videoModal.setAttribute("aria-hidden", "false");
   modalVideo.play().catch(() => {});
 }
 
 function closeReelModal() {
-  if (!modal || !modalVideo) return;
+  if (!videoModal || !modalVideo) return;
   modalVideo.pause();
   modalVideo.removeAttribute("src");
   modalVideo.load();
-  modal.classList.remove("open");
-  modal.setAttribute("aria-hidden", "true");
+  videoModal.classList.remove("open");
+  videoModal.setAttribute("aria-hidden", "true");
 }
 
 document.querySelectorAll(".reel-card").forEach((card) => {
@@ -617,8 +1047,8 @@ document.querySelectorAll(".reel-card").forEach((card) => {
 
   card.addEventListener("click", () => {
     const src = card.dataset.video;
-    const titleEl = card.querySelector("h4");
-    openReelModal(src, titleEl ? titleEl.textContent : "Reel");
+    const titleEl = card.querySelector("h3");
+    if (src) openReelModal(src, titleEl ? titleEl.textContent : "Reel");
   });
 });
 
@@ -626,8 +1056,93 @@ document.querySelectorAll("[data-close-modal]").forEach((el) => {
   el.addEventListener("click", closeReelModal);
 });
 
+/* WHATSAPP SCREENSHOT LIGHTBOX */
+const imageModal = document.querySelector("#imageModal");
+const openChatProofBtn = document.querySelector("#openChatProof");
+
+function closeImageModal() {
+  if (!imageModal) return;
+  imageModal.classList.remove("open");
+  imageModal.setAttribute("aria-hidden", "true");
+}
+
+if (openChatProofBtn && imageModal) {
+  openChatProofBtn.addEventListener("click", () => {
+    imageModal.classList.add("open");
+    imageModal.setAttribute("aria-hidden", "false");
+  });
+}
+
+document.querySelectorAll("[data-close-image-modal]").forEach((el) => {
+  el.addEventListener("click", closeImageModal);
+});
+
+/* GLOBAL ESCAPE KEY */
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && modal && modal.classList.contains("open")) {
+  if (e.key === "Escape") {
     closeReelModal();
+    closeImageModal();
+    closeMenu();
   }
 });
+
+/* SCROLL PROGRESS BAR */
+const scrollProgress = document.querySelector("#scrollProgress");
+if (scrollProgress) {
+  let ticking = false;
+  const updateProgress = () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+    scrollProgress.style.width = `${pct.toFixed(2)}%`;
+    ticking = false;
+  };
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateProgress);
+        ticking = true;
+      }
+    },
+    { passive: true }
+  );
+  updateProgress();
+}
+
+/* CURSOR SPOTLIGHT GLOW ON CARDS */
+if (!prefersReducedMotion && window.matchMedia("(hover: hover)").matches) {
+  document.querySelectorAll(".glass-card").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${((e.clientX - rect.left) / rect.width) * 100}%`);
+      card.style.setProperty("--my", `${((e.clientY - rect.top) / rect.height) * 100}%`);
+    });
+  });
+}
+
+/* ACTIVE NAV LINK ON SCROLL */
+const navLinks = document.querySelectorAll(".site-nav a[href^='#']");
+const sections = Array.from(navLinks)
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+
+if ("IntersectionObserver" in window && sections.length > 0) {
+  const navObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const id = `#${entry.target.id}`;
+        navLinks.forEach((link) => {
+          link.classList.toggle("active", link.getAttribute("href") === id);
+        });
+      });
+    },
+    { rootMargin: "-40% 0px -50% 0px" }
+  );
+  sections.forEach((sec) => navObserver.observe(sec));
+}
+
+/* INITIALIZE SAVED LANGUAGE (DEFAULT: EN) */
+const savedLanguage = localStorage.getItem("portfolio-language");
+applyLanguage(savedLanguage === "es" ? "es" : "en");

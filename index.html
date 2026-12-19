@@ -1,841 +1,1160 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Evian Fernández Cabrera — Appointment Setter en Jayson Studios, Editor de Video en CapCut Pro y Community Manager desde La Habana, Cuba. Entrega el mismo día / máx. 24h."
+      content="Evian Fernández Cabrera — Lead It To Me. Digital & Business Assistant helping clinics, agencies, coaches, and SMBs save time, stay organized, manage client communication, and run daily operations smoothly."
     />
+    <meta
+      name="keywords"
+      content="Digital & Business Assistant, Remote Business Assistant, Administrative Support, Sales Support, Appointment Setter, Client Communication, Digital Management, Lead It To Me, Evian Fernández Cabrera"
+    />
+    <meta name="author" content="Evian Fernández Cabrera" />
     <meta name="theme-color" content="#07070B" />
-    <meta property="og:title" content="Evian — Video Editing (CapCut Pro), Community Manager & Appointment Setter" />
+    <meta property="og:title" content="Evian Fernández Cabrera — Digital &amp; Business Assistant | Lead It To Me" />
     <meta
       property="og:description"
-      content="Edito videos que retienen y venden + gestiono tus redes para traerte clientes. Entrega mismo día / máx. 24h, 100% remoto."
+      content="I help business owners save time, stay organized, manage client communication, and keep their daily operations running smoothly."
     />
-    <meta property="og:image" content="Resources/EvianPortrait.jpeg" />
+    <meta property="og:image" content="Resources/Evian%20Fernandez%20Foto%20Profesional.jpeg" />
     <meta property="og:type" content="website" />
-    <title>Evian — Editor de Video (CapCut Pro), Community Manager &amp; Appointment Setter</title>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Evian Fernández Cabrera — Digital &amp; Business Assistant" />
+    <meta
+      name="twitter:description"
+      content="Your remote partner for administrative support, client communication, sales assistance, and digital operations."
+    />
+    <meta name="twitter:image" content="Resources/Evian%20Fernandez%20Foto%20Profesional.jpeg" />
+    <title>Evian Fernández Cabrera — Digital &amp; Business Assistant | Lead It To Me</title>
     <link rel="icon" type="image/jpeg" href="Resources/JaysonStudios.jpeg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
     <div class="ambient-bg" aria-hidden="true">
       <div class="ambient-orb orb-cyan"></div>
       <div class="ambient-orb orb-violet"></div>
       <div class="ambient-grid"></div>
     </div>
 
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to content</a>
 
-    <header class="site-header">
-      <a class="wordmark" href="#inicio" aria-label="Evian, inicio">
-        EV<span>.</span>
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header" id="siteHeader">
+      <a class="wordmark" href="#home" aria-label="Lead It To Me — Evian Fernández, home">
+        <span class="wordmark-mark">EV<span class="wordmark-dot">.</span></span>
         <small>LEAD IT TO ME</small>
       </a>
-      <nav class="site-nav" aria-label="Navegación principal">
-        <a href="#videos" data-i18n="navVideos">Portafolio</a>
-        <a href="#tarifas" data-i18n="navPricing">Tarifas</a>
-        <a href="#packs" data-i18n="navPacks">Packs</a>
-        <a href="#calculadora" data-i18n="navCalc">Calculadora</a>
-        <a href="#faq" data-i18n="navFaq">FAQ</a>
-        <button class="language-toggle" type="button" aria-label="Cambiar a inglés">
-          <span data-lang="es" class="active">ES</span><b>/</b><span data-lang="en">EN</span>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#experience" data-i18n="navExperience">Experience</a>
+        <a href="#portfolio" data-i18n="navPortfolio">Proof of Work</a>
+        <a href="#pricing" data-i18n="navPricing">Pricing</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="language-toggle" type="button" id="languageToggle" aria-label="Switch to Spanish">
+          <span data-lang="es">ES</span><b>/</b><span data-lang="en" class="active">EN</span>
         </button>
         <a
-          class="nav-contact"
-          href="https://wa.me/17029641509?text=Hola%20Evian%2C%20vi%20tu%20portafolio%20y%20quiero%20cotizar%20edici%C3%B3n%20de%20video%20%2F%20gesti%C3%B3n%20de%20redes."
+          class="nav-cta"
+          href="https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20remote%20support%20for%20my%20business."
           target="_blank"
           rel="noopener"
-          data-i18n="navContact"
+          data-i18n="navCta"
+          data-wa-link="header"
         >
-          WhatsApp <span aria-hidden="true">↗</span>
+          Let's Talk <span aria-hidden="true">↗</span>
         </a>
-      </nav>
+        <button
+          class="menu-toggle"
+          type="button"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </header>
 
-    <main id="contenido">
-      <!-- 1. HERO -->
-      <section class="hero section-wrap" id="inicio">
+    <main id="main-content">
+      <!-- 1. HERO SECTION -->
+      <section class="hero section-wrap" id="home">
         <div class="hero-copy">
-          <div class="hero-eyebrow-row stagger" style="--delay: 0ms">
-            <p class="eyebrow">
-              <span class="status-dot"></span>
-              <span data-i18n="available">Disponible · España, México &amp; Latam</span>
+          <div class="hero-status-row stagger" style="--delay: 0ms">
+            <p class="eyebrow status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="heroStatus">Digital &amp; Business Assistant · Remote Support</span>
             </p>
           </div>
 
-          <h1 class="stagger" style="--delay: 80ms" data-i18n="heroTitle">
-            Edito videos que <span>retienen y venden</span> + gestiono tus redes para traerte clientes.
-          </h1>
-
-          <p class="hero-intro stagger" style="--delay: 160ms" data-i18n="heroIntro">
-            Soy <strong>Evian</strong>, Appointment Setter en <strong>Jayson Studios</strong>. No hago videos “bonitos” por hacerlos ni publico por publicar. Cada pieza está diseñada para retener atención, generar mensajes a WhatsApp y cerrar citas.
+          <p class="hero-brand-kicker stagger" style="--delay: 50ms">
+            <strong>EVIAN FERNÁNDEZ CABRERA</strong>
+            <span aria-hidden="true">·</span>
+            <span>LEAD IT TO ME</span>
           </p>
 
-          <div class="hero-badges stagger" style="--delay: 220ms" aria-label="Diferenciales clave">
-            <span class="neon-badge badge-cyan" data-i18n="badgeVolume">⚡ Producción flexible</span>
-            <span class="neon-badge badge-violet" data-i18n="badgeSpeed">⏱️ Entrega mismo día / máx. 24h</span>
-            <span class="neon-badge badge-glass" data-i18n="badgeRemote">🌎 100% Remoto</span>
-            <span class="neon-badge badge-glass" data-i18n="badgeSales">🎯 Enfoque en ventas</span>
+          <h1 class="stagger" style="--delay: 100ms" data-i18n="heroTitle">
+            Your Business Needs More Than an <span>Assistant.</span>
+          </h1>
+
+          <p class="hero-intro stagger" style="--delay: 160ms" data-i18n="heroSubtitle">
+            Your remote partner for administrative support, client communication, sales assistance and digital operations.
+          </p>
+
+          <p class="hero-value-prop stagger" style="--delay: 210ms" data-i18n="heroValueProp">
+            “I help business owners save time, stay organized, manage client communication, and keep their daily operations running smoothly.”
+          </p>
+
+          <div class="hero-audience stagger" style="--delay: 250ms" aria-label="Businesses I support">
+            <span class="audience-label" data-i18n="whoIHelpLabel">Supporting:</span>
+            <span class="tag-pill" data-i18n="aud1">Aesthetic &amp; Dental Clinics</span>
+            <span class="tag-pill" data-i18n="aud2">Marketing Agencies</span>
+            <span class="tag-pill" data-i18n="aud3">Coaches &amp; Consultants</span>
+            <span class="tag-pill" data-i18n="aud4">SMBs &amp; Founders</span>
           </div>
 
-          <div class="hero-actions stagger" style="--delay: 280ms">
+          <div class="hero-actions stagger" style="--delay: 300ms">
+            <a class="button button-primary" href="#contact" data-i18n="heroCtaPrimary">
+              Let's Work Together <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-glass" href="#services" data-i18n="heroCtaSecondary">
+              Explore My Services <span aria-hidden="true">↘</span>
+            </a>
             <a
-              class="button button-primary"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20hablar%20contigo%20sobre%20videos%20y%20gesti%C3%B3n%20de%20redes%20para%20mi%20negocio."
+              class="button button-ghost"
+              href="https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20remote%20business%20support."
               target="_blank"
               rel="noopener"
+              data-wa-link="hero"
+              aria-label="Message on WhatsApp"
             >
-              <span data-i18n="heroWhatsapp">Hablar por WhatsApp</span>
-              <span aria-hidden="true">↗</span>
+              <svg class="icon-sm" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16.04 3.2C8.96 3.2 3.2 8.84 3.2 15.77c0 2.22.61 4.38 1.77 6.28L3 29l7.12-1.87a12.96 12.96 0 0 0 5.92 1.44c7.08 0 12.84-5.64 12.84-12.57S23.12 3.2 16.04 3.2Zm7.52 17.93c-.32.9-1.87 1.72-2.59 1.83-.66.1-1.5.14-2.43-.15-.56-.18-1.28-.42-2.21-.82-3.89-1.68-6.43-5.57-6.62-5.83-.19-.26-1.58-2.1-1.58-4.01 0-1.91.99-2.84 1.35-3.23.36-.38.78-.48 1.04-.48h.75c.24.01.57-.09.89.68.32.77 1.09 2.66 1.18 2.85.1.19.16.42.03.68-.13.26-.19.42-.38.65-.19.23-.4.51-.57.68-.19.19-.39.4-.17.78.22.38.98 1.62 2.11 2.62 1.45 1.29 2.67 1.69 3.05 1.88.38.19.61.16.83-.1.22-.26.96-1.12 1.21-1.5.26-.39.51-.32.87-.19.35.13 2.24 1.06 2.62 1.25.38.19.64.29.73.45.1.16.1.92-.22 1.82Z"/>
+              </svg>
+              <span data-i18n="heroWhatsapp">WhatsApp</span>
             </a>
-            <a class="button button-glass" href="#videos">
-              <span data-i18n="heroPortfolio">Ver portafolio</span>
-              <span aria-hidden="true">↘</span>
-            </a>
-          </div>
-
-          <div class="hero-stats stagger" style="--delay: 340ms" aria-label="Métricas rápidas">
-            <div>
-              <strong>24h</strong>
-              <span data-i18n="statsDelivery">Entrega mismo día<br />o máximo 24h</span>
-            </div>
-            <div>
-              <strong>CapCut Pro</strong>
-              <span data-i18n="statsSoftware">Edición vertical<br />de alta retención</span>
-            </div>
-            <div>
-              <strong>B2B/B2C</strong>
-              <span data-i18n="statsSetter">Mentalidad<br />Appointment Setter</span>
-            </div>
           </div>
         </div>
 
         <div class="hero-profile stagger" style="--delay: 180ms">
-          <div class="portrait-stage">
-            <div class="portrait-glow" aria-hidden="true"></div>
-            <div class="hero-portrait glass-frame">
-              <img
-                class="real-photo"
-                src="Resources/EvianPortrait.jpeg"
-                alt="Evian Fernández Cabrera — Appointment Setter, Editor de Video en CapCut Pro y Community Manager"
-              />
-              <div class="portrait-rim-overlay" aria-hidden="true"></div>
-              <div class="portrait-badge">
-                <span>JAYSON STUDIOS</span>
-                <strong>SETTER &amp; EDITOR · CAPCUT PRO</strong>
-              </div>
+          <div class="portrait-stage cutout-stage">
+            <div class="portrait-glow cutout-aura" aria-hidden="true"></div>
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <img
+              class="real-photo cutout-photo"
+              src="Resources/EvianCutout.png"
+              alt="Evian Fernández Cabrera — Digital and Business Assistant"
+            />
+            <div class="portrait-bottom-fade" aria-hidden="true"></div>
+            <div class="portrait-badge floating-badge">
+              <span>LEAD IT TO ME</span>
+              <strong data-i18n="portraitRole">DIGITAL &amp; BUSINESS ASSISTANT</strong>
             </div>
           </div>
           <div class="profile-details">
             <div class="profile-pill">
-              <span class="cuba-flag" aria-label="Bandera de Cuba">🇨🇺</span>
-              <span data-i18n="locationText">La Habana, Cuba</span>
+              <span class="pill-flag" aria-hidden="true">🇨🇺</span>
+              <span data-i18n="locationText">Havana, Cuba</span>
             </div>
             <div class="profile-pill pill-accent">
-              <strong>18</strong>
-              <span data-i18n="ageText">años · Alto rendimiento</span>
+              <span data-i18n="remoteMode">Remote · International Clients</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 2. PORTAFOLIO CON TIMELINE (ESTILO CRISTIAN LÓPEZ) -->
-      <section class="videos section-wrap section-border reveal" id="videos">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="videosEyebrow">01 — Portafolio Vertical 9:16 + Timeline</p>
-            <h2 data-i18n="videosTitle">Reels por nicho,<br /><span>editados en CapCut Pro.</span></h2>
-          </div>
-          <span class="section-note" data-i18n="videosNote">Haz clic en cualquier reel para reproducirlo en pantalla completa</span>
-        </div>
-
-        <!-- Visual CapCut Pro Editing Timeline Bar -->
-        <div class="timeline-studio glass-card" aria-label="Simulación de línea de tiempo de edición">
-          <div class="timeline-header">
-            <div class="timeline-brand">
-              <img src="Resources/capcutlogo.jpeg" alt="CapCut Pro" loading="lazy" />
-              <div>
-                <strong>CapCut Pro · Timeline de Alta Retención</strong>
-                <span data-i18n="timelineSub">Estructura optimizada para frenar el scroll y convertir en WhatsApp</span>
-              </div>
+      <!-- 2. ABOUT ME -->
+      <section class="about section-wrap section-border reveal" id="about">
+        <div class="about-left">
+          <p class="eyebrow" data-i18n="aboutEyebrow">01 — About Me</p>
+          <h2 data-i18n="aboutTitle">A reliable partner you can <span>delegate to with confidence.</span></h2>
+          <div class="about-meta-card glass-card">
+            <div class="about-meta-row">
+              <span class="meta-label" data-i18n="metaPositionLabel">Positioning</span>
+              <strong data-i18n="metaPositionVal">Digital &amp; Business Assistant</strong>
             </div>
-            <span class="timeline-clock">00:00:00 — 00:00:60</span>
-          </div>
-
-          <div class="timeline-ruler" aria-hidden="true">
-            <span>00:00:00</span>
-            <span>00:00:15</span>
-            <span>00:00:30</span>
-            <span>00:00:45</span>
-            <span>00:00:60</span>
-          </div>
-
-          <div class="timeline-tracks">
-            <div class="playhead" aria-hidden="true"></div>
-            <div class="track-row">
-              <span class="track-name" data-i18n="track1">V1 · Hook &amp; Cortes</span>
-              <div class="track-clips">
-                <span class="clip clip-hook" style="width: 14%" data-i18n="clipHook">Hook 0–3s</span>
-                <span class="clip clip-cut" style="width: 28%" data-i18n="clipPain">Dolor / Problema</span>
-                <span class="clip clip-cut" style="width: 38%" data-i18n="clipValue">Prueba / Ritmo</span>
-                <span class="clip clip-cta" style="width: 20%" data-i18n="clipCta">CTA WhatsApp</span>
-              </div>
+            <div class="about-meta-row">
+              <span class="meta-label" data-i18n="metaBrandLabel">Personal Brand</span>
+              <strong>Lead It To Me</strong>
             </div>
-            <div class="track-row">
-              <span class="track-name" data-i18n="track2">T1 · Subtítulos</span>
-              <div class="track-clips">
-                <span class="clip clip-sub" style="width: 96%" data-i18n="clipSubs">Subtítulos dinámicos + palabras clave resaltadas</span>
-              </div>
+            <div class="about-meta-row">
+              <span class="meta-label" data-i18n="metaWorkModeLabel">Collaboration</span>
+              <strong data-i18n="metaWorkModeVal">Remote · International Teams</strong>
             </div>
-            <div class="track-row">
-              <span class="track-name" data-i18n="track3">A1 · SFX &amp; Color</span>
-              <div class="track-clips">
-                <span class="clip clip-sfx" style="width: 22%">Whoosh / Risers</span>
-                <span class="clip clip-sfx" style="width: 48%" data-i18n="clipColor">Corrección de color + B-Roll</span>
-                <span class="clip clip-sfx" style="width: 26%">Impact + Pop</span>
-              </div>
+            <div class="about-meta-row">
+              <span class="meta-label" data-i18n="metaLangLabel">Languages</span>
+              <strong data-i18n="metaLangVal">English (Intermediate) · Spanish (Native)</strong>
             </div>
           </div>
         </div>
 
-        <!-- 4 Categorías de Portafolio con todos los videos existentes -->
-        <div class="portfolio-categories">
-          <!-- Categoría 1: Clínicas Dentales y Estéticas -->
-          <div class="category-block">
-            <div class="category-head">
-              <div>
-                <span class="cat-badge">01 · NICHO PRINCIPAL</span>
-                <h3 data-i18n="cat1Title">Clínicas Dentales y Estéticas</h3>
-              </div>
-              <p data-i18n="cat1Desc">
-                Retención basada en autoridad médica y confianza visual: gancho inicial directo al tratamiento, transiciones limpias y cierre enfocado en agendar valoración por WhatsApp.
-              </p>
-            </div>
-            <div class="video-grid-vertical two-cols">
-              <article class="reel-card tilt-card" data-video="Resources/VideoClinicaDentalCDMX.mp4">
-                <div class="reel-frame">
-                  <span class="reel-badge badge-new" data-i18n="badgeNew">NUEVO REEL</span>
-                  <video muted loop playsinline preload="metadata" poster="Resources/PosterClinicaDentalCDMX.jpg">
-                    <source src="Resources/VideoClinicaDentalCDMX.mp4" type="video/mp4" />
-                  </video>
-                  <button class="reel-play-btn" type="button" aria-label="Reproducir Clínica Dental CDMX"><span>▶</span></button>
-                </div>
-                <div class="reel-meta">
-                  <div class="reel-meta-top">
-                    <span class="reel-num">01</span>
-                    <span class="reel-tag">Clínica Dental · CDMX</span>
-                  </div>
-                  <h4 data-i18n="video5Title">Clínica Dental CDMX — Captación</h4>
-                  <p data-i18n="video5Desc">Reel vertical para clínica dental en Ciudad de México: ritmo ágil, subtítulos dinámicos y enfoque en generar confianza y citas por WhatsApp.</p>
-                  <span class="capcut-chip">
-                    <svg class="capcut-svg" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M14.5 7.2 C14.5 5.6 13.4 4.8 12 4.8 H6.8 C5.2 4.8 4.2 5.8 4.2 7.4 V9.2 L19.8 17.2" />
-                      <path d="M14.5 16.8 C14.5 18.4 13.4 19.2 12 19.2 H6.8 C5.2 19.2 4.2 18.2 4.2 16.6 V14.8 L19.8 6.8" />
-                    </svg>
-                    <span data-i18n="editedCapcut">Editado en CapCut Pro</span>
-                  </span>
-                </div>
-              </article>
-
-              <article class="reel-card tilt-card" data-video="Resources/Dra.AnnaLasutaVideo.mp4">
-                <div class="reel-frame">
-                  <video muted loop playsinline preload="metadata" poster="Resources/DraAnnaLasutaPoster.jpg">
-                    <source src="Resources/Dra.AnnaLasutaVideo.mp4" type="video/mp4" />
-                  </video>
-                  <button class="reel-play-btn" type="button" aria-label="Reproducir Clínica Anna Lasuta Frolova"><span>▶</span></button>
-                </div>
-                <div class="reel-meta">
-                  <div class="reel-meta-top">
-                    <span class="reel-num">02</span>
-                    <span class="reel-tag">Clínica Estética</span>
-                  </div>
-                  <h4 data-i18n="video3Title">Clínica Anna Lasuta Frolova</h4>
-                  <p data-i18n="video3Desc">Vídeo premium para elevar la imagen de la Clínica Anna Lasuta Frolova: edición cuidada, composición elegante y narrativa enfocada en confianza médica.</p>
-                  <span class="capcut-chip">
-                    <svg class="capcut-svg" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M14.5 7.2 C14.5 5.6 13.4 4.8 12 4.8 H6.8 C5.2 4.8 4.2 5.8 4.2 7.4 V9.2 L19.8 17.2" />
-                      <path d="M14.5 16.8 C14.5 18.4 13.4 19.2 12 19.2 H6.8 C5.2 19.2 4.2 18.2 4.2 16.6 V14.8 L19.8 6.8" />
-                    </svg>
-                    <span data-i18n="editedCapcut">Editado en CapCut Pro</span>
-                  </span>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- Categorías 2, 3 y 4 con los videos existentes -->
-          <div class="video-grid-vertical three-cols">
-            <!-- Categoría 2: Coaches & Infoproductores -->
-            <div class="category-card-wrap">
-              <div class="category-mini-head">
-                <span class="cat-badge">02 · VENTAS &amp; MENTORÍA</span>
-                <h3 data-i18n="cat2Title">Coaches &amp; Infoproductores</h3>
-                <p data-i18n="cat2Desc">Ritmo rápido con subtítulos de alto contraste y énfasis en objeciones para filtrar prospectos cualificados antes de la llamada.</p>
-              </div>
-              <article class="reel-card tilt-card" data-video="Resources/AppointmentSetting.mp4">
-                <div class="reel-frame">
-                  <video muted loop playsinline preload="metadata" poster="Resources/PosterAppointmentSetting.jpg">
-                    <source src="Resources/AppointmentSetting.mp4" type="video/mp4" />
-                  </video>
-                  <button class="reel-play-btn" type="button" aria-label="Reproducir Appointment Setting"><span>▶</span></button>
-                </div>
-                <div class="reel-meta">
-                  <div class="reel-meta-top">
-                    <span class="reel-num">03</span>
-                    <span class="reel-tag" data-i18n="video2Tag">Appointment Setter · Mi Camino</span>
-                  </div>
-                  <h4 data-i18n="video2Title">Appointment Setter · Mi Camino</h4>
-                  <p data-i18n="video2Desc">Mi camino como Appointment Setter: disciplina, ventas y resultados. De cero a agendar citas de alto valor con estrategia, constancia y foco en conversión.</p>
-                  <span class="capcut-chip">
-                    <svg class="capcut-svg" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M14.5 7.2 C14.5 5.6 13.4 4.8 12 4.8 H6.8 C5.2 4.8 4.2 5.8 4.2 7.4 V9.2 L19.8 17.2" />
-                      <path d="M14.5 16.8 C14.5 18.4 13.4 19.2 12 19.2 H6.8 C5.2 19.2 4.2 18.2 4.2 16.6 V14.8 L19.8 6.8" />
-                    </svg>
-                    <span data-i18n="editedCapcut">Editado en CapCut Pro</span>
-                  </span>
-                </div>
-              </article>
-            </div>
-
-            <!-- Categoría 3: Barberías -->
-            <div class="category-card-wrap">
-              <div class="category-mini-head">
-                <span class="cat-badge">03 · ESTILO &amp; RITMO</span>
-                <h3 data-i18n="cat3Title">Barberías</h3>
-                <p data-i18n="cat3Desc">Cortes sincronizados al beat, diseño sonoro (SFX) y estética urbana dinámica que retiene hasta el resultado final del corte.</p>
-              </div>
-              <article class="reel-card tilt-card" data-video="Resources/HeartVideo.mp4">
-                <div class="reel-frame">
-                  <video muted loop playsinline preload="metadata" poster="Resources/PosterHeart.jpg">
-                    <source src="Resources/HeartVideo.mp4" type="video/mp4" />
-                  </video>
-                  <button class="reel-play-btn" type="button" aria-label="Reproducir Luna Diagnostic · Salud Preventiva"><span>▶</span></button>
-                </div>
-                <div class="reel-meta">
-                  <div class="reel-meta-top">
-                    <span class="reel-num">04</span>
-                    <span class="reel-tag" data-i18n="video1Tag">Luna Diagnostic · Salud Preventiva</span>
-                  </div>
-                  <h4 data-i18n="video1Title">Luna Diagnostic · Salud Preventiva</h4>
-                  <p data-i18n="video1Desc">Campaña para Luna Diagnostic: metáfora visual de un edificio colapsando para representar lo que le pasa a tu cuerpo cuando no te cuidas. Edición de alto impacto con ritmo, gancho visual y mensaje claro para concientizar sobre salud preventiva.</p>
-                  <span class="capcut-chip">
-                    <svg class="capcut-svg" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M14.5 7.2 C14.5 5.6 13.4 4.8 12 4.8 H6.8 C5.2 4.8 4.2 5.8 4.2 7.4 V9.2 L19.8 17.2" />
-                      <path d="M14.5 16.8 C14.5 18.4 13.4 19.2 12 19.2 H6.8 C5.2 19.2 4.2 18.2 4.2 16.6 V14.8 L19.8 6.8" />
-                    </svg>
-                    <span data-i18n="editedCapcut">Editado en CapCut Pro</span>
-                  </span>
-                </div>
-              </article>
-            </div>
-
-            <!-- Categoría 4: Negocios Locales -->
-            <div class="category-card-wrap">
-              <div class="category-mini-head">
-                <span class="cat-badge">04 · MARCA LOCAL</span>
-                <h3 data-i18n="cat4Title">Negocios Locales</h3>
-                <p data-i18n="cat4Desc">Presentación clara de instalaciones, propuesta de valor y llamada a la acción directa para atraer clientes de tu ciudad.</p>
-              </div>
-              <article class="reel-card tilt-card" data-video="Resources/EdificioVideo.mp4">
-                <div class="reel-frame">
-                  <video muted loop playsinline preload="metadata" poster="Resources/PosterEdificio.jpg">
-                    <source src="Resources/EdificioVideo.mp4" type="video/mp4" />
-                  </video>
-                  <button class="reel-play-btn" type="button" aria-label="Reproducir Luna Diagnostic · Cardiovascular"><span>▶</span></button>
-                </div>
-                <div class="reel-meta">
-                  <div class="reel-meta-top">
-                    <span class="reel-num">05</span>
-                    <span class="reel-tag" data-i18n="video4Tag">Luna Diagnostic · Cardiovascular</span>
-                  </div>
-                  <h4 data-i18n="video4Title">Luna Diagnostic · Cardiovascular</h4>
-                  <p data-i18n="video4Desc">Campaña cardiovascular para Luna Diagnostic: hook emocional sobre el corazón y la urgencia de cuidarlo a tiempo. Edición enfocada en retención, subtítulos dinámicos y ritmo ágil para que el mensaje médico llegue hasta el final.</p>
-                  <span class="capcut-chip">
-                    <svg class="capcut-svg" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M14.5 7.2 C14.5 5.6 13.4 4.8 12 4.8 H6.8 C5.2 4.8 4.2 5.8 4.2 7.4 V9.2 L19.8 17.2" />
-                      <path d="M14.5 16.8 C14.5 18.4 13.4 19.2 12 19.2 H6.8 C5.2 19.2 4.2 18.2 4.2 16.6 V14.8 L19.8 6.8" />
-                    </svg>
-                    <span data-i18n="editedCapcut">Editado en CapCut Pro</span>
-                  </span>
-                </div>
-              </article>
-            </div>
-          </div>
+        <div class="about-copy">
+          <p data-i18n="aboutP1">
+            I'm Evian Fernández Cabrera, a remote Digital &amp; Business Assistant focused on helping business owners stay organized, communicate clearly with clients, and keep daily operations running smoothly.
+          </p>
+          <p data-i18n="aboutP2">
+            My background spans sales, appointment setting, client communication, and social media management. That combination allows me to support your business not only with routine tasks, but also with lead follow-up, scheduling, and keeping your digital presence structured.
+          </p>
+          <p data-i18n="aboutP3">
+            When you delegate to me, you get clear updates, disciplined follow-through, and a solution-oriented mindset designed to save you time so you can focus on higher-level decisions.
+          </p>
+          <p class="about-closing" data-i18n="aboutP4">
+            Built for long-term remote collaboration with clinics, marketing agencies, coaches, consultants, and growing businesses.
+          </p>
         </div>
       </section>
 
-      <!-- 3. PRUEBA SOCIAL VERIFICADA -->
-      <section class="social-proof section-wrap section-border reveal" id="prueba-social">
+      <!-- 3. SERVICES (3 MAIN CATEGORIES) -->
+      <section class="services-section section-wrap section-border reveal" id="services">
         <div class="section-heading">
           <div>
-            <p class="eyebrow" data-i18n="proofEyebrow">02 — Prueba Social Verificada</p>
-            <h2 data-i18n="proofTitle">Clientes y creadores que<br /><span>han confiado en mi trabajo.</span></h2>
+            <p class="eyebrow" data-i18n="servicesEyebrow">02 — Services</p>
+            <h2 data-i18n="servicesTitle">Three Core Areas of <span>Business Support.</span></h2>
           </div>
-          <span class="section-note" data-i18n="proofNote">Resultados reales en Setting, Redes y Edición</span>
+          <p class="section-note" data-i18n="servicesSubtitle">
+            Structured remote assistance designed to reduce your workload, improve follow-up, and keep operations organized.
+          </p>
         </div>
 
-        <div class="proof-metrics-bar">
-          <div class="proof-pill glass-card">
-            <span>⚡</span>
-            <strong data-i18n="proofMet1">Entrega en mismo día</strong>
-          </div>
-          <div class="proof-pill glass-card">
-            <span>💬</span>
-            <strong data-i18n="proofMet2">Atención de leads</strong>
-          </div>
-          <div class="proof-pill glass-card">
-            <span>🎯</span>
-            <strong data-i18n="proofMet3">Adaptación al estilo del cliente</strong>
-          </div>
-        </div>
-
-        <div class="proof-grid">
-          <article class="proof-card glass-card">
-            <img src="Resources/ChatSetting.jpeg" alt="Captura real de conversación de WhatsApp y agenda" loading="lazy" />
-            <div class="proof-body">
-              <span class="cat-badge">CAPTURA REAL · WHATSAPP</span>
-              <h3 data-i18n="proofCard1Title">Reunión agendada desde lead en frío</h3>
-              <p data-i18n="proofCard1Desc">Prospección, manejo de objeción de agenda y cierre de llamada confirmada en Google Meet para clínica estética.</p>
+        <div class="services-grid services-three">
+          <!-- A. Administrative Support -->
+          <article class="service-card glass-card">
+            <div class="service-card-head">
+              <span class="service-index">A · 01</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg>
+              </span>
             </div>
+            <h3 data-i18n="srvATitle">Administrative Support</h3>
+            <p class="service-desc" data-i18n="srvADesc">Keep your daily operations, tasks, documents, and schedules structured and under control.</p>
+            <ul class="service-list">
+              <li data-i18n="srvAL1">Task organization</li>
+              <li data-i18n="srvAL2">Digital administrative management</li>
+              <li data-i18n="srvAL3">Document preparation</li>
+              <li data-i18n="srvAL4">Online research</li>
+              <li data-i18n="srvAL5">Information organization</li>
+              <li data-i18n="srvAL6">Calendar &amp; meeting coordination</li>
+              <li data-i18n="srvAL7">Daily operations support</li>
+            </ul>
+            <a class="service-cta" href="#contact" data-i18n="srvCta">Discuss this support ↗</a>
           </article>
 
+          <!-- B. Sales & Client Support -->
+          <article class="service-card glass-card service-accent">
+            <div class="service-card-head">
+              <span class="service-index">B · 02</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="srvBTitle">Sales &amp; Client Support</h3>
+            <p class="service-desc" data-i18n="srvBDesc">Respond promptly, follow up with prospects, and maintain clear communication across your pipeline.</p>
+            <ul class="service-list">
+              <li data-i18n="srvBL1">Prospecting potential clients</li>
+              <li data-i18n="srvBL2">Lead generation</li>
+              <li data-i18n="srvBL3">Lead qualification</li>
+              <li data-i18n="srvBL4">Appointment setting</li>
+              <li data-i18n="srvBL5">Prospect follow-up</li>
+              <li data-i18n="srvBL6">Message &amp; inquiry management</li>
+              <li data-i18n="srvBL7">Customer communication</li>
+              <li data-i18n="srvBL8">Commercial pipeline organization</li>
+            </ul>
+            <a class="service-cta" href="#contact" data-i18n="srvCta">Discuss this support ↗</a>
+          </article>
+
+          <!-- C. Digital Management -->
+          <article class="service-card glass-card">
+            <div class="service-card-head">
+              <span class="service-index">C · 03</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="srvCTitle">Digital Management</h3>
+            <p class="service-desc" data-i18n="srvCDesc">Maintain an active, organized online presence with complementary content and short-form editing support.</p>
+            <ul class="service-list">
+              <li data-i18n="srvCL1">Social media management</li>
+              <li data-i18n="srvCL2">Content scheduling &amp; publishing</li>
+              <li data-i18n="srvCL3">Canva graphic design</li>
+              <li data-i18n="srvCL4">Copywriting</li>
+              <li data-i18n="srvCL5">Short-form video editing (complementary)</li>
+              <li data-i18n="srvCL6">Reels, TikToks &amp; YouTube Shorts</li>
+              <li data-i18n="srvCL7">Digital content organization</li>
+            </ul>
+            <a class="service-cta" href="#contact" data-i18n="srvCta">Discuss this support ↗</a>
+          </article>
+        </div>
+
+        <!-- Compact Daily Tools & Platforms Stack -->
+        <div class="stack-panel glass-card">
+          <div class="stack-panel-head">
+            <span class="cat-badge" data-i18n="stackEyebrow">TOOLS &amp; PLATFORMS</span>
+            <h3 data-i18n="stackTitle">Tools I use to organize workflows, communication &amp; digital presence</h3>
+          </div>
+          <div class="tools-grid tools-compact">
+            <div class="tool-card">
+              <span class="tool-icon tool-svg tool-sheets" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v6h6M8 13h8M8 17h8M12 13v4"/></svg>
+              </span>
+              <div>
+                <strong>Google Sheets</strong>
+                <span data-i18n="toolSheetsDesc">Cloud tracking &amp; reporting</span>
+              </div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon tool-svg tool-sheets" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg>
+              </span>
+              <div>
+                <strong>Excel</strong>
+                <span data-i18n="toolExcelDesc">Organization &amp; tracking</span>
+              </div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon tool-svg tool-crm" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 19v-1a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1"/><path d="M16 11h5M18.5 8.5v5"/></svg>
+              </span>
+              <div>
+                <strong>CRM</strong>
+                <span data-i18n="toolCrmDesc">Pipeline &amp; lead management</span>
+              </div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon tool-svg tool-wa" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M16.04 3.2C8.96 3.2 3.2 8.84 3.2 15.77c0 2.22.61 4.38 1.77 6.28L3 29l7.12-1.87a12.96 12.96 0 0 0 5.92 1.44c7.08 0 12.84-5.64 12.84-12.57S23.12 3.2 16.04 3.2Zm7.52 17.93c-.32.9-1.87 1.72-2.59 1.83-.66.1-1.5.14-2.43-.15-.56-.18-1.28-.42-2.21-.82-3.89-1.68-6.43-5.57-6.62-5.83-.19-.26-1.58-2.1-1.58-4.01 0-1.91.99-2.84 1.35-3.23.36-.38.78-.48 1.04-.48h.75c.24.01.57-.09.89.68.32.77 1.09 2.66 1.18 2.85.1.19.16.42.03.68-.13.26-.19.42-.38.65-.19.23-.4.51-.57.68-.19.19-.39.4-.17.78.22.38.98 1.62 2.11 2.62 1.45 1.29 2.67 1.69 3.05 1.88.38.19.61.16.83-.1.22-.26.96-1.12 1.21-1.5.26-.39.51-.32.87-.19.35.13 2.24 1.06 2.62 1.25.38.19.64.29.73.45.1.16.1.92-.22 1.82Z"/></svg>
+              </span>
+              <div>
+                <strong>WhatsApp</strong>
+                <span data-i18n="toolWaDesc">Client communication &amp; follow-up</span>
+              </div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon tool-svg" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg>
+              </span>
+              <div>
+                <strong>Google Meet</strong>
+                <span data-i18n="toolMeetDesc">Meeting coordination</span>
+              </div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon tool-svg tool-meta" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 12c-1.8-2.7-3.4-4.5-5.3-4.5C4.4 7.5 3 9.5 3 12s1.4 4.5 3.7 4.5c1.9 0 3.5-1.8 5.3-4.5Zm0 0c1.8-2.7 3.4-4.5 5.3-4.5C19.6 7.5 21 9.5 21 12s-1.4 4.5-3.7 4.5c-1.9 0-3.5-1.8-5.3-4.5Z"/></svg>
+              </span>
+              <div>
+                <strong>Meta Ads</strong>
+                <span data-i18n="toolMetaDesc">Campaign support &amp; lead gen</span>
+              </div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon tool-svg tool-ai" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.9L12 3z"/><path d="M19 16l.8 2 .2.2L22 19l-2 .8-.2.2L19 22l-.8-2-.2-.2L16 19l2-.8.2-.2L19 16z"/></svg>
+              </span>
+              <div>
+                <strong data-i18n="toolAiTitle">AI Agents</strong>
+                <span data-i18n="toolAiDesc">Workflow support &amp; productivity</span>
+              </div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon tool-svg tool-canva" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 14c1.2 1.8 4.8 1.8 6 0M9 9h.01M15 9h.01"/></svg>
+              </span>
+              <div>
+                <strong>Canva</strong>
+                <span data-i18n="toolCanvaDesc">Social graphics &amp; layouts</span>
+              </div>
+            </div>
+            <div class="tool-card">
+              <span class="tool-icon" aria-hidden="true">
+                <img src="Resources/capcutlogo.jpeg" alt="CapCut Pro" loading="lazy" />
+              </span>
+              <div>
+                <strong>CapCut Pro</strong>
+                <span data-i18n="toolCapcutDesc">Complementary video editing</span>
+              </div>
+            </div>
+            <div class="tool-card tool-card-socials-inline">
+              <div class="tool-socials-head">
+                <strong data-i18n="toolSocialsTitle">Social Platforms</strong>
+                <span data-i18n="toolSocialsDesc">All major channels</span>
+              </div>
+              <div class="social-logos-row" aria-label="Social media platforms">
+                <span class="social-logo" title="Instagram" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                </span>
+                <span class="social-logo" title="TikTok" aria-label="TikTok">
+                  <svg viewBox="0 0 24 24"><path d="M14 3v12.5a3.5 3.5 0 1 1-3-3.46M14 3c.6 2.8 2.6 4.7 5.5 5"/></svg>
+                </span>
+                <span class="social-logo" title="Facebook" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v5h4v-5h3l1-4h-4V8a1 1 0 0 1 1-1z"/></svg>
+                </span>
+                <span class="social-logo" title="YouTube" aria-label="YouTube">
+                  <svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.5l5.5 2.5L10 14.5v-5z" fill="currentColor" stroke="none"/></svg>
+                </span>
+                <span class="social-logo" title="LinkedIn" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v6M8 7.5v.01M12 16v-6m0 2c0-1.5 1-2.5 2.5-2.5S17 10.5 17 12v4"/></svg>
+                </span>
+                <span class="social-logo" title="X / Twitter" aria-label="X">
+                  <svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. EXPERIENCE -->
+      <section class="experience-section section-wrap section-border reveal" id="experience">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="expEyebrow">03 — Experience</p>
+            <h2 data-i18n="expTitle">Real Roles &amp; <span>Proven Responsibilities.</span></h2>
+          </div>
+          <p class="section-note" data-i18n="expNote">
+            Documented experience across commercial outreach, client communication, and social media management.
+          </p>
+        </div>
+
+        <div class="exp-timeline">
+          <article class="exp-item glass-card">
+            <div class="exp-marker" aria-hidden="true"></div>
+            <div class="exp-header">
+              <div>
+                <span class="exp-type" data-i18n="exp1Type">Agency Experience</span>
+                <h3>Jayson Studios</h3>
+                <p class="exp-role" data-i18n="exp1Role">Appointment Setter &amp; Sales Development Representative (SDR)</p>
+              </div>
+              <img class="exp-logo" src="Resources/JaysonStudios.jpeg" alt="Jayson Studios logo" loading="lazy" />
+            </div>
+            <p class="exp-summary" data-i18n="exp1Summary">
+              Supporting prospecting, lead qualification, follow-up, and meeting coordination for aesthetic clinics through structured, professional commercial conversations.
+            </p>
+            <ul class="exp-tags">
+              <li data-i18n="exp1F1">Prospecting</li>
+              <li data-i18n="exp1F2">Lead qualification</li>
+              <li data-i18n="exp1F3">Cold outreach</li>
+              <li data-i18n="exp1F4">Customer communication</li>
+              <li data-i18n="exp1F5">Objection handling</li>
+              <li data-i18n="exp1F6">Lead follow-up</li>
+              <li data-i18n="exp1F7">Meeting coordination</li>
+              <li data-i18n="exp1F8">Appointment scheduling</li>
+            </ul>
+          </article>
+
+          <article class="exp-item glass-card">
+            <div class="exp-marker" aria-hidden="true"></div>
+            <div class="exp-header">
+              <div>
+                <span class="exp-type" data-i18n="exp2Type">Digital Management Experience</span>
+                <h3>Luna Diagnostic Imaging</h3>
+                <p class="exp-role" data-i18n="exp2Role">Community Management &amp; Digital Communication</p>
+              </div>
+            </div>
+            <p class="exp-summary" data-i18n="exp2Summary">
+              Managed social media channels, organized content publishing, supported brand promotion, and kept digital communication clear and consistent.
+            </p>
+            <ul class="exp-tags">
+              <li data-i18n="exp2F1">Social media management</li>
+              <li data-i18n="exp2F2">Digital communication</li>
+              <li data-i18n="exp2F3">Content organization</li>
+              <li data-i18n="exp2F4">Content publishing</li>
+              <li data-i18n="exp2F5">Brand promotion</li>
+            </ul>
+          </article>
+
+          <article class="exp-item glass-card">
+            <div class="exp-marker" aria-hidden="true"></div>
+            <div class="exp-header">
+              <div>
+                <span class="exp-type" data-i18n="exp3Type">Commercial Experience · 1 Year</span>
+                <h3 data-i18n="exp3Company">Sales Experience</h3>
+                <p class="exp-role" data-i18n="exp3Role">Sales Representative</p>
+              </div>
+            </div>
+            <p class="exp-summary" data-i18n="exp3Summary">
+              One year promoting and selling appliances with direct customer service, clear product presentation, and attentive sales communication.
+            </p>
+            <ul class="exp-tags">
+              <li data-i18n="exp3F1">Product promotion</li>
+              <li data-i18n="exp3F2">Customer service</li>
+              <li data-i18n="exp3F3">Sales communication</li>
+              <li data-i18n="exp3F4">Product presentation</li>
+              <li data-i18n="exp3F5">Customer interaction</li>
+            </ul>
+          </article>
+
+          <article class="exp-item exp-item-independent glass-card">
+            <div class="exp-marker marker-violet" aria-hidden="true"></div>
+            <div class="exp-header">
+              <div>
+                <span class="exp-type type-violet" data-i18n="exp4Type">Complementary Independent Practice</span>
+                <h3 data-i18n="exp4Company">Independent Digital Services</h3>
+                <p class="exp-role" data-i18n="exp4Role">Project-Based Content &amp; Editing Support</p>
+              </div>
+            </div>
+            <p class="exp-summary" data-i18n="exp4Summary">
+              Independent project work offered alongside business support roles — producing social graphics, copywriting, and short-form edited videos when needed.
+            </p>
+            <ul class="exp-tags">
+              <li data-i18n="exp4F1">Canva designs</li>
+              <li data-i18n="exp4F2">Copywriting</li>
+              <li data-i18n="exp4F3">Social media content</li>
+              <li data-i18n="exp4F4">Short-form video editing</li>
+              <li data-i18n="exp4F5">Brand content adaptation</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. WHY WORK WITH ME (7 PILLARS) -->
+      <section class="why-section section-wrap section-border reveal" id="why">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="whyEyebrow">04 — Why Work With Me</p>
+            <h2 data-i18n="whyTitle">Dependable Support Built on <span>Clear Habits.</span></h2>
+          </div>
+          <p class="section-note" data-i18n="whyNote">
+            What business owners can expect when delegating day-to-day responsibilities to me.
+          </p>
+        </div>
+
+        <div class="why-grid-seven">
+          <article class="pillar-card glass-card">
+            <span class="pillar-num">01</span>
+            <h3 data-i18n="pil1Title">Organization &amp; Responsibility</h3>
+            <p data-i18n="pil1Desc">I keep tasks, documents, and priorities structured so nothing important falls through the cracks.</p>
+          </article>
+          <article class="pillar-card glass-card">
+            <span class="pillar-num">02</span>
+            <h3 data-i18n="pil2Title">Clear Communication</h3>
+            <p data-i18n="pil2Desc">Consistent updates, respectful client messaging, and direct communication so you always know the status.</p>
+          </article>
+          <article class="pillar-card glass-card">
+            <span class="pillar-num">03</span>
+            <h3 data-i18n="pil3Title">Adaptability</h3>
+            <p data-i18n="pil3Desc">Comfortable adjusting to your tools, workflows, and business style across remote environments.</p>
+          </article>
+          <article class="pillar-card glass-card">
+            <span class="pillar-num">04</span>
+            <h3 data-i18n="pil4Title">Attention to Detail</h3>
+            <p data-i18n="pil4Desc">Careful execution on messages, schedules, tracking sheets, and published materials.</p>
+          </article>
+          <article class="pillar-card glass-card">
+            <span class="pillar-num">05</span>
+            <h3 data-i18n="pil5Title">Solution-Oriented Mindset</h3>
+            <p data-i18n="pil5Desc">Instead of only flagging obstacles, I look for practical ways to keep tasks moving forward.</p>
+          </article>
+          <article class="pillar-card glass-card">
+            <span class="pillar-num">06</span>
+            <h3 data-i18n="pil6Title">Remote Work Ready</h3>
+            <p data-i18n="pil6Desc">Equipped to collaborate reliably with international teams and business owners online.</p>
+          </article>
+          <article class="pillar-card glass-card pillar-wide">
+            <span class="pillar-num">07</span>
+            <h3 data-i18n="pil7Title">Commitment to Tasks &amp; Deadlines</h3>
+            <p data-i18n="pil7Desc">I treat delegated responsibilities seriously, working with discipline to meet agreed timelines and expectations.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. PORTFOLIO / PROOF OF WORK -->
+      <section class="social-proof section-wrap section-border reveal" id="portfolio">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="proofEyebrow">05 — Portfolio &amp; Proof of Work</p>
+            <h2 data-i18n="proofTitle">Verified Experience, Testimonials &amp; <span>Real Samples.</span></h2>
+          </div>
+          <span class="section-note" data-i18n="proofNote">Real testimonials, outreach conversations, and digital content samples</span>
+        </div>
+
+        <!-- Verified Testimonials & Proof Cards -->
+        <div class="proof-grid">
           <article class="proof-card glass-card">
             <div class="proof-person">
               <img src="Resources/GerardJefe.jpeg" alt="Gerard González Corbeto — Jayson Studios" loading="lazy" />
               <div>
                 <strong>Gerard González Corbeto</strong>
-                <span>Jayson Studios · Director</span>
+                <span data-i18n="gerardRole">Jayson Studios · Director</span>
               </div>
             </div>
             <blockquote data-i18n="proofCard2Quote">
-              “Evian forma parte del equipo de Appointment Setting &amp; SDR en Jayson Studios, prospectando y calificando leads para clínicas estéticas con disciplina y foco en agenda.”
+              “Evian is part of the Appointment Setting &amp; SDR team at Jayson Studios, prospecting and qualifying leads for aesthetic clinics with discipline and focus.”
             </blockquote>
             <a
               class="text-link-neon"
               href="https://www.linkedin.com/in/gerard-gonzález-corbeto-429085303?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
               target="_blank"
               rel="noopener"
+              data-i18n="viewLinkedin"
             >
-              Ver perfil en LinkedIn ↗
+              View LinkedIn profile ↗
             </a>
           </article>
 
-          <article class="proof-card glass-card proof-upcoming">
-            <span class="cat-badge">TESTIMONIOS &amp; REDES</span>
-            <h3>Luna Diagnostic Imaging + Próximamente</h3>
-            <p data-i18n="proofCard3Desc">
-              Experiencia previa gestionando las redes de <strong>Luna Diagnostic Imaging</strong> y trabajando con marcas como Clínica Anna Lasuta Frolova.
+          <article class="proof-card glass-card">
+            <button class="proof-img-btn" type="button" id="openChatProof" aria-label="View WhatsApp conversation screenshot">
+              <img src="Resources/ChatSetting.jpeg" alt="Real WhatsApp appointment setting conversation screenshot" loading="lazy" />
+              <span class="proof-img-hint" data-i18n="zoomHint">View full screenshot ↗</span>
+            </button>
+            <div class="proof-body">
+              <span class="cat-badge" data-i18n="proofChatBadge">REAL CONVERSATION · WHATSAPP</span>
+              <h3 data-i18n="proofCard1Title">Meeting scheduled from a cold lead</h3>
+              <p data-i18n="proofCard1Desc">Prospecting, calendar objection handling, and confirmed Google Meet call for an aesthetic clinic.</p>
+            </div>
+          </article>
+
+          <article class="proof-card glass-card">
+            <div class="proof-person">
+              <img src="Resources/JaysonStudios.jpeg" alt="Jayson Studios" loading="lazy" />
+              <div>
+                <strong>Jayson Studios</strong>
+                <span data-i18n="jaysonSub">Appointment Setting &amp; SDR</span>
+              </div>
+            </div>
+            <p class="proof-text" data-i18n="proofJaysonText">
+              Supporting prospecting, lead qualification, follow-up, and meeting coordination for aesthetic clinics.
             </p>
-            <div class="upcoming-box">
-              <strong data-i18n="proofUpcomingTitle">📸 Próximamente: capturas reales de clientes</strong>
-              <span data-i18n="proofUpcomingSub">Espacio reservado para nuevas capturas de feedback y resultados semanales de edición.</span>
+            <div class="proof-divider"></div>
+            <span class="cat-badge type-violet" data-i18n="lunaBadge">COMMUNITY MANAGEMENT</span>
+            <h3 class="proof-luna-title">Luna Diagnostic Imaging</h3>
+            <p class="proof-text" data-i18n="proofLunaText">
+              Experience managing social media publishing, digital communication, and content organization.
+            </p>
+          </article>
+        </div>
+
+        <!-- Interactive WhatsApp Conversation Case Study -->
+        <div class="setting-showcase">
+          <div class="setting-copy">
+            <p class="eyebrow" data-i18n="settingEyebrow">Client Communication Example</p>
+            <h3 data-i18n="settingTitle">From a cold lead to a <span>scheduled meeting.</span></h3>
+            <p data-i18n="settingDescription">
+              Adapted real conversation showing how I manage business inquiries: listening to the clinic's situation, handling scheduling objections calmly, and confirming a Google Meet call.
+            </p>
+            <div class="case-facts">
+              <div><strong>3</strong><span data-i18n="fact1">key stages</span></div>
+              <div><strong>1</strong><span data-i18n="fact2">booked meeting</span></div>
+              <div><strong>90</strong><span data-i18n="fact3">days strategy</span></div>
+            </div>
+          </div>
+
+          <div class="phone-shell" aria-label="Interactive WhatsApp conversation simulation">
+            <div class="phone-top">
+              <span class="back-arrow" aria-hidden="true">‹</span>
+              <img class="contact-avatar" src="Resources/JaysonStudios.jpeg" alt="Jayson Studios" loading="lazy" />
+              <div class="contact-name">
+                <strong data-i18n="clientName">Client</strong>
+                <span data-i18n="onlineStatus">online</span>
+              </div>
+              <span class="phone-icon" aria-hidden="true">⋮</span>
+            </div>
+            <div class="chat-stage" id="chatStage" aria-live="polite">
+              <div class="day-label" data-i18n="chatDate">November 11</div>
+            </div>
+            <div class="chat-controls">
+              <button class="chat-button" type="button" data-step="0" data-i18n="chatStart">Start conversation</button>
+              <button class="chat-button chat-next" type="button" data-next disabled data-i18n="chatNext">Next message</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Selected Digital Content & Video Samples (Complementary Work) -->
+        <div class="sub-section-head">
+          <div>
+            <p class="eyebrow" data-i18n="samplesEyebrow">Selected Digital Content Samples</p>
+            <h3 data-i18n="samplesTitle">Complementary content &amp; <span>short-form video work.</span></h3>
+          </div>
+          <span class="section-note" data-i18n="portfolioNote">Click any video reel to play it in full screen</span>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter content samples">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">All Work</button>
+          <button class="filter-btn" type="button" data-filter="medical" role="tab" aria-selected="false" data-i18n="filterMedical">Medical &amp; Aesthetic Clinics</button>
+          <button class="filter-btn" type="button" data-filter="sales" role="tab" aria-selected="false" data-i18n="filterSales">Sales &amp; Appointment Setting</button>
+          <button class="filter-btn" type="button" data-filter="healthcare" role="tab" aria-selected="false" data-i18n="filterHealthcare">Healthcare Campaigns</button>
+          <button class="filter-btn" type="button" data-filter="social" role="tab" aria-selected="false" data-i18n="filterSocial">Social Media Content</button>
+          <button class="filter-btn" type="button" data-filter="brand" role="tab" aria-selected="false" data-i18n="filterBrand">Business &amp; Brand Content</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- 1. Clínica Dental CDMX -->
+          <article class="reel-card portfolio-item glass-card" data-category="medical" data-video="Resources/VideoClinicaDentalCDMX.mp4">
+            <div class="reel-frame">
+              <span class="reel-badge badge-cyan-solid" data-i18n="badgeClinics">MEDICAL</span>
+              <video muted loop playsinline preload="metadata" poster="Resources/PosterClinicaDentalCDMX.jpg">
+                <source src="Resources/VideoClinicaDentalCDMX.mp4" type="video/mp4" />
+              </video>
+              <button class="reel-play-btn" type="button" aria-label="Play CDMX Dental Clinic video"><span>▶</span></button>
+            </div>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-num">01</span>
+                <span class="reel-tag" data-i18n="catMedicalLabel">Medical &amp; Aesthetic Clinics</span>
+              </div>
+              <h3 data-i18n="proj1Title">Clínica Dental CDMX</h3>
+              <p data-i18n="proj1Desc">Vertical reel designed for a dental clinic in Mexico City with agile pacing, dynamic captions, and clear trust-building for WhatsApp inquiries.</p>
+              <div class="project-specs">
+                <div><span data-i18n="roleLabel">Role:</span> <strong data-i18n="proj1Role">Short-form Video Editing</strong></div>
+                <div><span data-i18n="toolLabel">Tool:</span> <strong>CapCut Pro</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Clínica Anna Lasuta Frolova -->
+          <article class="reel-card portfolio-item glass-card" data-category="medical" data-video="Resources/Dra.AnnaLasutaVideo.mp4">
+            <div class="reel-frame">
+              <span class="reel-badge badge-cyan-solid" data-i18n="badgeClinics">MEDICAL</span>
+              <video muted loop playsinline preload="metadata" poster="Resources/DraAnnaLasutaPoster.jpg">
+                <source src="Resources/Dra.AnnaLasutaVideo.mp4" type="video/mp4" />
+              </video>
+              <button class="reel-play-btn" type="button" aria-label="Play Anna Lasuta Frolova Clinic video"><span>▶</span></button>
+            </div>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-num">02</span>
+                <span class="reel-tag" data-i18n="catMedicalLabel">Medical &amp; Aesthetic Clinics</span>
+              </div>
+              <h3 data-i18n="proj2Title">Clínica Anna Lasuta Frolova</h3>
+              <p data-i18n="proj2Desc">Refined vertical video crafted to support the visual image of Clínica Anna Lasuta Frolova with clean framing and calm, trust-oriented storytelling.</p>
+              <div class="project-specs">
+                <div><span data-i18n="roleLabel">Role:</span> <strong data-i18n="proj2Role">Video Editing &amp; Visual Pacing</strong></div>
+                <div><span data-i18n="toolLabel">Tool:</span> <strong>CapCut Pro</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Appointment Setting -->
+          <article class="reel-card portfolio-item glass-card" data-category="sales" data-video="Resources/AppointmentSetting.mp4">
+            <div class="reel-frame">
+              <span class="reel-badge badge-violet-solid" data-i18n="badgeSales">SALES</span>
+              <video muted loop playsinline preload="metadata" poster="Resources/PosterAppointmentSetting.jpg">
+                <source src="Resources/AppointmentSetting.mp4" type="video/mp4" />
+              </video>
+              <button class="reel-play-btn" type="button" aria-label="Play Appointment Setter Journey video"><span>▶</span></button>
+            </div>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-num">03</span>
+                <span class="reel-tag" data-i18n="catSalesLabel">Sales &amp; Appointment Setting</span>
+              </div>
+              <h3 data-i18n="proj3Title">Appointment Setter · My Journey</h3>
+              <p data-i18n="proj3Desc">Personal brand piece reflecting discipline, outreach consistency, and a structured mindset focused on commercial conversations and scheduling.</p>
+              <div class="project-specs">
+                <div><span data-i18n="roleLabel">Role:</span> <strong data-i18n="proj3Role">Concept, Scripting &amp; Editing</strong></div>
+                <div><span data-i18n="toolLabel">Tool:</span> <strong>CapCut Pro</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. HeartVideo -> Cardiovascular -->
+          <article class="reel-card portfolio-item glass-card" data-category="healthcare" data-video="Resources/HeartVideo.mp4">
+            <div class="reel-frame">
+              <span class="reel-badge badge-cyan-solid" data-i18n="badgeHealth">HEALTHCARE</span>
+              <video muted loop playsinline preload="metadata" poster="Resources/PosterHeart.jpg">
+                <source src="Resources/HeartVideo.mp4" type="video/mp4" />
+              </video>
+              <button class="reel-play-btn" type="button" aria-label="Play Luna Diagnostic Cardiovascular video"><span>▶</span></button>
+            </div>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-num">04</span>
+                <span class="reel-tag" data-i18n="catHealthLabel">Healthcare Campaigns</span>
+              </div>
+              <h3 data-i18n="proj4Title">Luna Diagnostic · Cardiovascular</h3>
+              <p data-i18n="proj4Desc">Cardiovascular awareness campaign for Luna Diagnostic with an emotional hook on heart health, dynamic subtitles, and clear pacing for retention.</p>
+              <div class="project-specs">
+                <div><span data-i18n="roleLabel">Role:</span> <strong data-i18n="proj4Role">Campaign Video Editing</strong></div>
+                <div><span data-i18n="toolLabel">Tool:</span> <strong>CapCut Pro</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. EdificioVideo -> Preventive Health -->
+          <article class="reel-card portfolio-item glass-card" data-category="healthcare" data-video="Resources/EdificioVideo.mp4">
+            <div class="reel-frame">
+              <span class="reel-badge badge-cyan-solid" data-i18n="badgeHealth">HEALTHCARE</span>
+              <video muted loop playsinline preload="metadata" poster="Resources/PosterEdificio.jpg">
+                <source src="Resources/EdificioVideo.mp4" type="video/mp4" />
+              </video>
+              <button class="reel-play-btn" type="button" aria-label="Play Luna Diagnostic Preventive Health video"><span>▶</span></button>
+            </div>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-num">05</span>
+                <span class="reel-tag" data-i18n="catHealthLabel">Healthcare Campaigns</span>
+              </div>
+              <h3 data-i18n="proj5Title">Luna Diagnostic · Preventive Health</h3>
+              <p data-i18n="proj5Desc">Awareness piece using the visual metaphor of a collapsing building to illustrate the importance of preventive health care with a strong hook and message.</p>
+              <div class="project-specs">
+                <div><span data-i18n="roleLabel">Role:</span> <strong data-i18n="proj5Role">Campaign Video Editing</strong></div>
+                <div><span data-i18n="toolLabel">Tool:</span> <strong>CapCut Pro</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Social Media Content -->
+          <article class="static-project-card portfolio-item glass-card" data-category="social">
+            <div class="static-project-visual visual-social">
+              <span class="reel-badge badge-violet-solid" data-i18n="badgeSocial">SOCIAL MEDIA</span>
+              <div class="visual-inner">
+                <svg class="visual-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg>
+                <span data-i18n="proj6VisualLabel">Content Organization &amp; Publishing</span>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-num">06</span>
+                <span class="reel-tag" data-i18n="catSocialLabel">Social Media Content</span>
+              </div>
+              <h3 data-i18n="proj6Title">Luna Diagnostic Imaging · Social Presence</h3>
+              <p data-i18n="proj6Desc">Community management experience covering publishing schedules, content organization, digital communication, and brand promotion.</p>
+              <div class="project-specs">
+                <div><span data-i18n="roleLabel">Role:</span> <strong data-i18n="proj6Role">Community Management</strong></div>
+                <div><span data-i18n="toolLabel">Tool:</span> <strong>Canva · CapCut Pro</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Business & Brand Content -->
+          <article class="static-project-card portfolio-item glass-card" data-category="brand">
+            <div class="static-project-visual visual-brand">
+              <span class="reel-badge badge-cyan-solid" data-i18n="badgeBrand">BRAND</span>
+              <div class="visual-inner">
+                <svg class="visual-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+                <span data-i18n="proj7VisualLabel">Visual Adaptation &amp; Copywriting</span>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-num">07</span>
+                <span class="reel-tag" data-i18n="catBrandLabel">Business &amp; Brand Content</span>
+              </div>
+              <h3 data-i18n="proj7Title">Independent Brand Content Support</h3>
+              <p data-i18n="proj7Desc">Adapted digital graphics, social copywriting, and short-form content structured to keep brand messaging clear and consistent across channels.</p>
+              <div class="project-specs">
+                <div><span data-i18n="roleLabel">Role:</span> <strong data-i18n="proj7Role">Content &amp; Copy Support</strong></div>
+                <div><span data-i18n="toolLabel">Tool:</span> <strong>Canva · CapCut Pro</strong></div>
+              </div>
             </div>
           </article>
         </div>
       </section>
 
-      <!-- 4. SERVICIOS Y PRECIOS (BLOQUES SEMANALES) -->
-      <section class="pricing-section section-wrap section-border reveal" id="tarifas">
+      <!-- 7. WORKING PROCESS (5 STEPS) -->
+      <section class="process-section section-wrap section-border reveal" id="process">
         <div class="section-heading">
           <div>
-            <p class="eyebrow" data-i18n="pricingEyebrow">03 — Servicios y Precios Semanales</p>
-            <h2 data-i18n="pricingTitle">Planes semanales claros<br /><span>para escalar sin ataduras.</span></h2>
+            <p class="eyebrow" data-i18n="processEyebrow">06 — Working Process</p>
+            <h2 data-i18n="processTitle">How We Start <span>Working Together.</span></h2>
           </div>
-          <span class="section-note" data-i18n="pricingNote">Edición exclusivamente en CapCut Pro</span>
+          <p class="section-note" data-i18n="processNote">A clear, step-by-step remote onboarding process with no unnecessary friction.</p>
+        </div>
+
+        <div class="process-grid process-five">
+          <article class="process-step glass-card">
+            <span class="step-num" data-i18n="step1Num">Step 01</span>
+            <h3 data-i18n="step1Title">Initial Conversation</h3>
+            <p data-i18n="step1Desc">Reach out via WhatsApp for a brief, direct conversation about your business and goals.</p>
+          </article>
+          <article class="process-step glass-card">
+            <span class="step-num" data-i18n="step2Num">Step 02</span>
+            <h3 data-i18n="step2Title">Understanding Your Needs</h3>
+            <p data-i18n="step2Desc">We review the daily bottlenecks, client messages, or operations taking up your time.</p>
+          </article>
+          <article class="process-step glass-card">
+            <span class="step-num" data-i18n="step3Num">Step 03</span>
+            <h3 data-i18n="step3Title">Defining Tasks &amp; Priorities</h3>
+            <p data-i18n="step3Desc">We agree on exact responsibilities, communication channels, schedule, and realistic deliverables.</p>
+          </article>
+          <article class="process-step glass-card">
+            <span class="step-num" data-i18n="step4Num">Step 04</span>
+            <h3 data-i18n="step4Title">Starting Collaboration</h3>
+            <p data-i18n="step4Desc">I organize your tools and workflows and begin executing the agreed tasks consistently.</p>
+          </article>
+          <article class="process-step glass-card">
+            <span class="step-num" data-i18n="step5Num">Step 05</span>
+            <h3 data-i18n="step5Title">Ongoing Support</h3>
+            <p data-i18n="step5Desc">Clear progress updates, follow-up on pending items, and continuous alignment as your needs evolve.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 8. PRICING / COLLABORATION -->
+      <section class="pricing-section section-wrap section-border reveal" id="pricing">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="pricingEyebrow">07 — Pricing &amp; Collaboration</p>
+            <h2 data-i18n="pricingTitle">Structured Support <span>Options.</span></h2>
+          </div>
+          <span class="section-note" data-i18n="pricingNote">Clear weekly scope agreed in advance — no unlimited-availability promises</span>
         </div>
 
         <div class="weekly-grid">
-          <!-- Bloque A -->
-          <article class="price-card price-featured tilt-card">
-            <span class="featured-pill" data-i18n="blockAStar">PLAN ESTRELLA</span>
-            <span class="price-tier" data-i18n="blockATier">Bloque A · Edición de Video (CapCut Pro)</span>
-            <span class="capcut-chip capcut-chip-service">
-              <svg class="capcut-svg" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M14.5 7.2 C14.5 5.6 13.4 4.8 12 4.8 H6.8 C5.2 4.8 4.2 5.8 4.2 7.4 V9.2 L19.8 17.2" />
-                <path d="M14.5 16.8 C14.5 18.4 13.4 19.2 12 19.2 H6.8 C5.2 19.2 4.2 18.2 4.2 16.6 V14.8 L19.8 6.8" />
-              </svg>
-              <span data-i18n="editedCapcut">Editado en CapCut Pro</span>
-            </span>
-            <div class="price-amount"><strong>$65</strong> <span>USD / semana</span></div>
-            <p class="price-sub" data-i18n="blockASub">
-              Video individual (muestra): <strong>$15 USD</strong> · Plan Semanal incluye TODOS los videos que necesites para tu semana (Reels / TikTok / Shorts).
+          <!-- STARTER SUPPORT -->
+          <article class="price-card glass-card">
+            <span class="price-tier" data-i18n="tier1Name">Starter Support</span>
+            <div class="price-amount">
+              <strong data-i18n="tier1Price">Custom</strong>
+              <span data-i18n="tier1Unit">based on scope</span>
+            </div>
+            <p class="price-sub" data-i18n="tier1Sub">
+              For business owners who need reliable administrative support and day-to-day organization.
             </p>
             <ul class="price-features">
-              <li data-i18n="blockAF1">Hook visual/sonoro, subtítulos dinámicos, animaciones, SFX y color</li>
-              <li data-i18n="blockAF2">Edición profesional 100% en CapCut Pro</li>
-              <li data-i18n="blockAF3">Entrega el mismo día (máximo 1 día si es muy exigente)</li>
-              <li data-i18n="blockAF4">Nota: si el volumen es excesivo o la edición muy compleja, se ajusta la tarifa</li>
+              <li data-i18n="tier1F1">Task &amp; information organization</li>
+              <li data-i18n="tier1F2">Document preparation &amp; online research</li>
+              <li data-i18n="tier1F3">Calendar &amp; meeting coordination</li>
+              <li data-i18n="tier1F4">Agreed weekly hours and clear priorities</li>
+            </ul>
+            <a
+              class="button button-glass full-btn"
+              href="https://wa.me/17029641509?text=Hello%20Evian%2C%20I%27m%20interested%20in%20Starter%20Support%20(administrative%20support%20and%20organization)."
+              target="_blank"
+              rel="noopener"
+              data-wa-link="tierStarter"
+              data-i18n="tier1Cta"
+            >Request a Quote ↗</a>
+          </article>
+
+          <!-- BUSINESS SUPPORT (Preserves existing $60–$75 USD/week) -->
+          <article class="price-card price-featured glass-card">
+            <span class="featured-pill" data-i18n="tier2Badge">POPULAR</span>
+            <span class="price-tier" data-i18n="tier2Name">Business Support</span>
+            <div class="price-amount">
+              <strong>$60–$75</strong>
+              <span data-i18n="usdWeek">USD / week</span>
+            </div>
+            <p class="price-sub" data-i18n="tier2Sub">
+              For businesses needing administrative organization, social presence, and ongoing client communication management.
+            </p>
+            <ul class="price-features">
+              <li data-i18n="tier2F1">Everything agreed under administrative &amp; organization needs</li>
+              <li data-i18n="tier2F2">Message, inquiry &amp; comment management</li>
+              <li data-i18n="tier2F3">Social media scheduling, publishing &amp; Canva designs</li>
+              <li data-i18n="tier2F4">Copywriting &amp; organized lead follow-up</li>
+              <li data-i18n="tier2F5">Clear weekly scope (no unlimited availability)</li>
             </ul>
             <a
               class="button button-primary full-btn"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20me%20interesa%20el%20Bloque%20A%20(Plan%20Semanal%20de%20Edici%C3%B3n%20%2465%20USD%2Fsemana)."
+              href="https://wa.me/17029641509?text=Hello%20Evian%2C%20I%27m%20interested%20in%20Business%20Support%20(%2460-%2475%20USD%2Fweek)."
               target="_blank"
               rel="noopener"
-              data-i18n="planCta"
-            >Elegir Bloque A ↗</a>
+              data-wa-link="tierBusiness"
+              data-i18n="tier2Cta"
+            >Start Business Support ↗</a>
           </article>
 
-          <!-- Bloque B -->
-          <article class="price-card tilt-card">
-            <span class="price-tier" data-i18n="blockBTier">Bloque B · Community Manager Integral</span>
-            <div class="price-amount"><strong>$60–$75</strong> <span>USD / semana</span></div>
-            <p class="price-sub" data-i18n="blockBSub">Gestión completa de todas tus redes sociales enfocada a captación.</p>
+          <!-- BUSINESS GROWTH SUPPORT (Preserves existing $90–$100 USD/week) -->
+          <article class="price-card glass-card">
+            <span class="price-tier" data-i18n="tier3Name">Business Growth Support</span>
+            <div class="price-amount">
+              <strong>$90–$100</strong>
+              <span data-i18n="usdWeek">USD / week</span>
+            </div>
+            <p class="price-sub" data-i18n="tier3Sub">
+              For businesses that also want commercial support, prospecting, meeting coordination, and complementary content.
+            </p>
             <ul class="price-features">
-              <li data-i18n="blockBF1">Publicar videos y posts en todas tus redes</li>
-              <li data-i18n="blockBF2">Diseño de piezas en Canva + copys persuasivos</li>
-              <li data-i18n="blockBF3">Respuesta a mensajes/comentarios, atención de llamadas y leads</li>
-              <li data-i18n="blockBF4">Creación de contenido si me lo indican</li>
+              <li data-i18n="tier3F1">Business Support scope (communication &amp; digital management)</li>
+              <li data-i18n="tier3F2">Lead prospecting, qualification &amp; appointment setting</li>
+              <li data-i18n="tier3F3">Pipeline tracking &amp; Google Meet coordination</li>
+              <li data-i18n="tier3F4">Complementary short-form video editing (CapCut Pro)</li>
+              <li data-i18n="tier3F5">Defined weekly deliverables agreed upfront</li>
             </ul>
             <a
               class="button button-glass full-btn"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20me%20interesa%20el%20Bloque%20B%20(Community%20Manager%20Integral%20%2460-%2475%20USD%2Fsemana)."
+              href="https://wa.me/17029641509?text=Hello%20Evian%2C%20I%27m%20interested%20in%20Business%20Growth%20Support%20(%2490-%24100%20USD%2Fweek)."
               target="_blank"
               rel="noopener"
-              data-i18n="planCtaB"
-            >Elegir Bloque B ↗</a>
-          </article>
-
-          <!-- Bloque C -->
-          <article class="price-card tilt-card glow-violet">
-            <span class="price-tier" data-i18n="blockCTier">Bloque C · Plan Completo Semanal</span>
-            <div class="price-amount"><strong>$90–$100</strong> <span>USD / semana</span></div>
-            <p class="price-sub" data-i18n="blockCSub">Video + Community Manager juntos con ahorro semanal directo.</p>
-            <ul class="price-features">
-              <li data-i18n="blockCF1">Todo lo incluido en el Bloque A (Edición CapCut Pro)</li>
-              <li data-i18n="blockCF2">Todo lo incluido en el Bloque B (Community Manager + Leads)</li>
-              <li data-i18n="blockCF3">Delega edición, publicación y atención de prospectos en un solo lugar</li>
-              <li data-i18n="blockCF4">Ahorro directo frente a contratar ambos por separado</li>
-            </ul>
-            <a
-              class="button button-glass full-btn"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20me%20interesa%20el%20Bloque%20C%20(Plan%20Completo%20Semanal%20%2490-%24100%20USD%2Fsemana)."
-              target="_blank"
-              rel="noopener"
-              data-i18n="planCtaC"
-            >Elegir Bloque C ↗</a>
+              data-wa-link="tierGrowth"
+              data-i18n="tier3Cta"
+            >Discuss Growth Support ↗</a>
           </article>
         </div>
 
         <div class="pricing-notes">
           <div class="note-box glass-card">
-            <strong data-i18n="trialTitle">🎬 Prueba inicial</strong>
-            <p data-i18n="trialText">1 video muestra con material del cliente (según calificación).</p>
+            <strong data-i18n="scopeNoteTitle">Scope &amp; availability</strong>
+            <p data-i18n="scopeNoteText">Every collaboration is organized around agreed tasks, working hours, and realistic weekly deliverables — never unlimited availability.</p>
           </div>
           <div class="note-box glass-card">
-            <strong data-i18n="paymentTitle">💳 Métodos de pago</strong>
-            <p data-i18n="paymentText">PayPal o USDT (Binance TRC20/BEP20).</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- 5. PACKS POR VOLUMEN -->
-      <section class="packs-section section-wrap section-border reveal" id="packs">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="packsEyebrow">04 — Packs por Volumen</p>
-            <h2 data-i18n="packsTitle">Compra por volumen,<br /><span>baja el costo por video.</span></h2>
-          </div>
-          <span class="section-note" data-i18n="packsNote">Acumulables dentro del mismo mes</span>
-        </div>
-
-        <div class="packs-grid">
-          <article class="pack-card glass-card tilt-card">
-            <span class="pack-code">PACK 01 · PRUEBA DE CALIDAD</span>
-            <div class="pack-qty"><strong>1</strong> <span data-i18n="packUnit1">video</span></div>
-            <div class="pack-price">$15 USD</div>
-            <p class="pack-unit-cost" data-i18n="pack1Note">Ideal para validar estilo y ritmo</p>
-            <a
-              class="button button-glass full-btn"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20el%20PACK%2001%20(1%20video%20-%20%2415%20USD)."
-              target="_blank"
-              rel="noopener"
-              data-i18n="packCta"
-            >Solicitar Pack 01 ↗</a>
-          </article>
-
-          <article class="pack-card glass-card tilt-card">
-            <span class="pack-code">PACK 02 · CREATOR</span>
-            <div class="pack-qty"><strong>5</strong> <span data-i18n="packUnit">videos</span></div>
-            <div class="pack-price">$65 USD</div>
-            <p class="pack-unit-cost">$13 USD c/u</p>
-            <a
-              class="button button-glass full-btn"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20el%20PACK%2002%20CREATOR%20(5%20videos%20-%20%2465%20USD)."
-              target="_blank"
-              rel="noopener"
-              data-i18n="packCta2"
-            >Solicitar Pack 02 ↗</a>
-          </article>
-
-          <article class="pack-card glass-card tilt-card pack-highlight">
-            <span class="pack-code">PACK 03 · PRO</span>
-            <div class="pack-qty"><strong>10</strong> <span data-i18n="packUnit">videos</span></div>
-            <div class="pack-price">$120 USD</div>
-            <p class="pack-unit-cost">$12 USD c/u</p>
-            <a
-              class="button button-primary full-btn"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20el%20PACK%2003%20PRO%20(10%20videos%20-%20%24120%20USD)."
-              target="_blank"
-              rel="noopener"
-              data-i18n="packCta3"
-            >Solicitar Pack 03 ↗</a>
-          </article>
-
-          <article class="pack-card glass-card tilt-card">
-            <span class="pack-code">PACK 04 · MASTER</span>
-            <div class="pack-qty"><strong>20</strong> <span data-i18n="packUnit">videos</span></div>
-            <div class="pack-price">$220 USD</div>
-            <p class="pack-unit-cost">$11 USD c/u</p>
-            <a
-              class="button button-glass full-btn"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20el%20PACK%2004%20MASTER%20(20%20videos%20-%20%24220%20USD)."
-              target="_blank"
-              rel="noopener"
-              data-i18n="packCta4"
-            >Solicitar Pack 04 ↗</a>
-          </article>
-        </div>
-
-        <p class="packs-footnote glass-card" data-i18n="packsFootnote">
-          📌 Los packs son acumulables dentro del mismo mes. Si necesitas más de 20 videos, escríbeme para un plan personalizado.
-        </p>
-      </section>
-
-      <!-- 6. CALCULADORA INTERACTIVA -->
-      <section class="calculator-section section-wrap section-border reveal" id="calculadora">
-        <div class="calc-box glass-card">
-          <div class="calc-info">
-            <p class="eyebrow" data-i18n="calcEyebrow">05 — Calculadora Interactiva</p>
-            <h2 data-i18n="calcTitle">Calcula tu presupuesto<br /><span>en segundos.</span></h2>
-            <p data-i18n="calcDesc">
-              Selecciona cuántos videos necesitas por semana y descubre automáticamente la tarifa estimada o el pack más conveniente.
-            </p>
-            <div class="calc-control">
-              <label for="videoCountInput" data-i18n="calcLabel">Videos que necesitas por semana:</label>
-              <div class="calc-input-row">
-                <input id="videoCountRange" type="range" min="1" max="25" value="5" aria-label="Selector deslizante de videos" />
-                <input id="videoCountInput" type="number" min="1" max="50" value="5" aria-label="Cantidad exacta de videos" />
-              </div>
-              <div class="calc-presets">
-                <button type="button" class="preset-btn" data-qty="1">1 video</button>
-                <button type="button" class="preset-btn active" data-qty="5">5 videos</button>
-                <button type="button" class="preset-btn" data-qty="10">10 videos</button>
-                <button type="button" class="preset-btn" data-qty="20">20 videos</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="calc-result-card">
-            <span class="calc-badge" id="calcRecommendation">PACK 02 · CREATOR / PLAN SEMANAL</span>
-            <div class="calc-total">
-              <strong id="calcPrice">$65</strong>
-              <span id="calcPeriod">USD / semana</span>
-            </div>
-            <p class="calc-breakdown" id="calcBreakdown">$13 USD por video · Entrega mismo día / máx. 24h</p>
-            <a
-              id="calcWhatsappBtn"
-              class="button button-primary full-btn"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20calcul%C3%A9%205%20videos%20por%20semana%20(%2465%20USD)%20y%20quiero%20contratar%20este%20c%C3%A1lculo."
-              target="_blank"
-              rel="noopener"
-              data-i18n="calcCta"
-            >
-              Contratar este cálculo ↗
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- 7. PROCESO DE TRABAJO (3 PASOS, TONO HUMANO) -->
-      <section class="process-section section-wrap section-border reveal" id="proceso">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="processEyebrow">06 — Proceso de Trabajo</p>
-            <h2 data-i18n="processTitle">Sin reuniones eternas.<br /><span>Así trabajamos en 3 pasos.</span></h2>
+            <strong data-i18n="paymentTitle">Payment methods</strong>
+            <p data-i18n="paymentText">PayPal or USDT (Binance TRC20/BEP20).</p>
           </div>
         </div>
 
-        <div class="process-grid">
-          <article class="process-step glass-card">
-            <span class="step-num">Paso 01</span>
-            <h3 data-i18n="step1Title">Brief y material</h3>
-            <p data-i18n="step1Desc">
-              Me cuentas qué vendes y a quién quieres atraer. Me envías tus clips crudos, referencias o guion por WhatsApp/Drive, o si prefieres yo te ayudo a armarlo. Sin reuniones eternas ni complicaciones.
-            </p>
-          </article>
-          <article class="process-step glass-card">
-            <span class="step-num">Paso 02</span>
-            <h3 data-i18n="step2Title">Edición estratégica (Mismo día / máx. 24h)</h3>
-            <p data-i18n="step2Desc">
-              Transformo tu material en piezas verticales con CapCut Pro: gancho en los primeros segundos, subtítulos dinámicos, ritmo ágil y corrección de color. Si contratas Community Manager, diseño también tus posts en Canva y redacto los textos.
-            </p>
-          </article>
-          <article class="process-step glass-card">
-            <span class="step-num">Paso 03</span>
-            <h3 data-i18n="step3Title">Entrega y optimización</h3>
-            <p data-i18n="step3Desc">
-              Recibes tus piezas listas para publicar el mismo día (o máximo en 1 día si es muy exigente). Si gestiono tus redes, yo mismo publico, respondo mensajes y doy seguimiento a los interesados para que no se te escape ningún cliente.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <!-- PERFIL & CASO REAL DE SETTING -->
-      <section class="about section-wrap section-border reveal" id="sobre-mi">
-        <div>
-          <p class="eyebrow" data-i18n="aboutEyebrow">07 — Perfil &amp; Trayectoria</p>
-          <h2 data-i18n="aboutTitle">Soy Evian Fernández Cabrera.</h2>
-          <div class="skills" aria-label="Habilidades">
-            <span>Appointment Setting</span>
-            <span>Prospección B2B / B2C</span>
-            <span>CapCut Pro</span>
-            <span>Canva</span>
-            <span>WhatsApp Closing</span>
-            <span>Google Meet</span>
-            <span data-i18n="englishSkill">Inglés — Intermedio</span>
-            <span>Excel</span>
-          </div>
-        </div>
-        <div class="about-copy">
-          <p data-i18n="aboutDescription">
-            Tengo 18 años y vivo en La Habana, Cuba 🇨🇺. Detrás de <strong>Lead It To Me</strong> hay una idea simple:
-            ayudar a los negocios a convertir conversaciones en oportunidades reales. Hoy trabajo como
-            appointment setter y SDR en <strong>Jayson Studios</strong>, una agencia de marketing digital que ayuda a clínicas
-            estéticas a captar más clientes con Meta y publicidad. Mi trabajo consiste en prospectar, filtrar
-            a los interesados y agendar reuniones calificadas para que el equipo hable solo con personas con
-            interés real.
-          </p>
-          <p data-i18n="aboutDescription2">
-            Además del setting, edito vídeos exclusivamente con <strong>CapCut Pro</strong>: Reels, TikToks, Shorts y piezas dinámicas orientadas a retención y ventas. También gestiono redes sociales con diseño en Canva y copywriting persuasivo.
-          </p>
-          <p data-i18n="aboutDescription3">
-            Empecé vendiendo y promocionando electrodomésticos durante un año y, después, gestioné las redes
-            de <strong>Luna Diagnostic Imaging</strong>. Me define la disciplina (entreno boxeo y calistenia) y el hambre de cumplir cada entrega sin excusas.
-          </p>
-        </div>
-      </section>
-
-      <section class="setting section-wrap section-border reveal" id="setting">
-        <div class="setting-copy">
-          <p class="eyebrow" data-i18n="settingEyebrow">08 — Caso de setting real</p>
-          <h2 data-i18n="settingTitle">De un lead frío<br /><span>a una reunión agendada.</span></h2>
-          <p data-i18n="settingDescription">
-            Conversación real adaptada para mostrar por qué entiendo lo que necesita un negocio: diagnóstico inicial,
-            identificación del problema, manejo de objeciones y cierre de agenda.
-          </p>
-          <div class="case-facts">
-            <div><strong>3</strong><span data-i18n="fact1">etapas clave</span></div>
-            <div><strong>1</strong><span data-i18n="fact2">reunión cerrada</span></div>
-            <div><strong>90</strong><span data-i18n="fact3">días de estrategia</span></div>
-          </div>
-          <a
-            class="gerard-testimonial glass-card"
-            href="https://www.linkedin.com/in/gerard-gonzález-corbeto-429085303?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
-            target="_blank"
-            rel="noopener"
-          >
-            <img src="Resources/GerardJefe.jpeg" alt="Gerard González Corbeto" loading="lazy" />
+        <!-- Preserved Optional Video Editing Packages & Calculator (Collapsible) -->
+        <details class="optional-drawer glass-card" id="videoPackages">
+          <summary class="optional-drawer-summary">
             <div>
-              <strong>Gerard González Corbeto</strong>
-              <span>Jayson Studios · LinkedIn</span>
+              <span class="cat-badge type-violet" data-i18n="optBadge">COMPLEMENTARY ADD-ON</span>
+              <strong data-i18n="optTitle">Looking only for short-form video editing plans or packs?</strong>
             </div>
-            <b aria-hidden="true">↗</b>
-          </a>
-        </div>
+            <span class="drawer-toggle-label" data-i18n="optToggle">View options +</span>
+          </summary>
 
-        <div class="phone-shell" aria-label="Simulación de conversación de WhatsApp">
-          <div class="phone-top">
-            <span class="back-arrow">‹</span>
-            <img class="contact-avatar jayson-avatar" src="Resources/JaysonStudios.jpeg" alt="Jayson Studios" loading="lazy" />
-            <div class="contact-name">
-              <strong data-i18n="clientName">Cliente</strong>
-              <span data-i18n="onlineStatus">conectado</span>
+          <div class="optional-drawer-body">
+            <div class="optional-weekly-row">
+              <div>
+                <h3 data-i18n="blockATier">Weekly Video Editing Plan (CapCut Pro)</h3>
+                <p data-i18n="blockASub">Single sample video: <strong>$15 USD</strong> · Weekly plan: <strong>$65 USD / week</strong> for short-form Reels / TikTok / Shorts within agreed volume and complexity.</p>
+              </div>
+              <a
+                class="button button-glass"
+                href="https://wa.me/17029641509?text=Hola%20Evian%2C%20me%20interesa%20el%20Plan%20Semanal%20de%20Edici%C3%B3n%20(%2465%20USD%2Fsemana)."
+                target="_blank"
+                rel="noopener"
+                data-i18n="planCta"
+              >Ask about this plan ↗</a>
             </div>
-            <span class="phone-icon">⋮</span>
+
+            <div class="packs-grid" id="packs">
+              <article class="pack-card glass-card">
+                <span class="pack-code" data-i18n="pack1Code">PACK 01 · SAMPLE</span>
+                <div class="pack-qty"><strong>1</strong> <span data-i18n="packUnit1">video</span></div>
+                <div class="pack-price">$15 USD</div>
+                <p class="pack-unit-cost" data-i18n="pack1Note">Ideal to test style and pacing</p>
+                <a class="button button-glass full-btn" href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20el%20PACK%2001%20(1%20video%20-%20%2415%20USD)." target="_blank" rel="noopener" data-i18n="packCta">Request Pack 01 ↗</a>
+              </article>
+              <article class="pack-card glass-card">
+                <span class="pack-code">PACK 02 · CREATOR</span>
+                <div class="pack-qty"><strong>5</strong> <span data-i18n="packUnit">videos</span></div>
+                <div class="pack-price">$65 USD</div>
+                <p class="pack-unit-cost" data-i18n="pack2Cost">$13 USD each</p>
+                <a class="button button-glass full-btn" href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20el%20PACK%2002%20CREATOR%20(5%20videos%20-%20%2465%20USD)." target="_blank" rel="noopener" data-i18n="packCta2">Request Pack 02 ↗</a>
+              </article>
+              <article class="pack-card glass-card pack-highlight">
+                <span class="pack-code">PACK 03 · PRO</span>
+                <div class="pack-qty"><strong>10</strong> <span data-i18n="packUnit">videos</span></div>
+                <div class="pack-price">$120 USD</div>
+                <p class="pack-unit-cost" data-i18n="pack3Cost">$12 USD each</p>
+                <a class="button button-primary full-btn" href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20el%20PACK%2003%20PRO%20(10%20videos%20-%20%24120%20USD)." target="_blank" rel="noopener" data-i18n="packCta3">Request Pack 03 ↗</a>
+              </article>
+              <article class="pack-card glass-card">
+                <span class="pack-code">PACK 04 · MASTER</span>
+                <div class="pack-qty"><strong>20</strong> <span data-i18n="packUnit">videos</span></div>
+                <div class="pack-price">$220 USD</div>
+                <p class="pack-unit-cost" data-i18n="pack4Cost">$11 USD each</p>
+                <a class="button button-glass full-btn" href="https://wa.me/17029641509?text=Hola%20Evian%2C%20quiero%20el%20PACK%2004%20MASTER%20(20%20videos%20-%20%24220%20USD)." target="_blank" rel="noopener" data-i18n="packCta4">Request Pack 04 ↗</a>
+              </article>
+            </div>
+
+            <div class="calc-box glass-card" id="calculator">
+              <div class="calc-info">
+                <span class="cat-badge" data-i18n="calcEyebrow">VIDEO BUDGET CALCULATOR</span>
+                <h3 data-i18n="calcTitle">Estimate your weekly video budget.</h3>
+                <p data-i18n="calcDesc">Select how many short-form videos you need per week to see the recommended rate or pack.</p>
+                <div class="calc-control">
+                  <label for="videoCountInput" data-i18n="calcLabel">Videos needed per week:</label>
+                  <div class="calc-input-row">
+                    <input id="videoCountRange" type="range" min="1" max="25" value="5" aria-label="Video count slider" />
+                    <input id="videoCountInput" type="number" min="1" max="50" value="5" aria-label="Exact video count" />
+                  </div>
+                  <div class="calc-presets">
+                    <button type="button" class="preset-btn" data-qty="1" data-i18n="preset1">1 video</button>
+                    <button type="button" class="preset-btn active" data-qty="5" data-i18n="preset5">5 videos</button>
+                    <button type="button" class="preset-btn" data-qty="10" data-i18n="preset10">10 videos</button>
+                    <button type="button" class="preset-btn" data-qty="20" data-i18n="preset20">20 videos</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-result-card">
+                <span class="calc-badge" id="calcRecommendation">PACK 02 · CREATOR / WEEKLY PLAN</span>
+                <div class="calc-total">
+                  <strong id="calcPrice">$65</strong>
+                  <span id="calcPeriod">USD / week</span>
+                </div>
+                <p class="calc-breakdown" id="calcBreakdown">$13 USD per video · Same-day / max 24h delivery</p>
+                <a
+                  id="calcWhatsappBtn"
+                  class="button button-primary full-btn"
+                  href="https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20calculated%205%20videos%20per%20week%20(%2465%20USD)%20and%20would%20like%20to%20book%20it."
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="calcCta"
+                >
+                  Book this estimate ↗
+                </a>
+              </div>
+            </div>
           </div>
-          <div class="chat-stage" id="chatStage" aria-live="polite">
-            <div class="day-label">11 de noviembre</div>
-          </div>
-          <div class="chat-controls">
-            <button class="chat-button" type="button" data-step="0" data-i18n="chatStart">Iniciar conversación</button>
-            <button class="chat-button chat-next" type="button" data-next disabled data-i18n="chatNext">Siguiente mensaje</button>
-          </div>
+        </details>
+
+        <!-- Compact FAQ -->
+        <div class="faq-list" id="faq">
+          <details class="faq-item glass-card">
+            <summary data-i18n="faq1Q">Do you work with international clients remotely?</summary>
+            <p data-i18n="faq1A">Yes. I work 100% remotely with businesses, agencies, clinics, and founders internationally.</p>
+          </details>
+          <details class="faq-item glass-card">
+            <summary data-i18n="faq2Q">How do we define tasks and hours?</summary>
+            <p data-i18n="faq2A">Before starting, we agree on exact tasks, priorities, communication channels, and weekly scope so expectations stay clear.</p>
+          </details>
+          <details class="faq-item glass-card">
+            <summary data-i18n="faq3Q">What payment methods do you accept?</summary>
+            <p data-i18n="faq3A">PayPal or USDT (Binance TRC20/BEP20).</p>
+          </details>
+          <details class="faq-item glass-card">
+            <summary data-i18n="faq4Q">Can I include short-form video editing?</summary>
+            <p data-i18n="faq4A">Yes, short-form editing in CapCut Pro is available as a complementary service or separate pack with fast turnaround.</p>
+          </details>
         </div>
       </section>
 
-      <!-- 8. PREGUNTAS FRECUENTES (FAQ) -->
-      <section class="faq-section section-wrap section-border reveal" id="faq">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow" data-i18n="faqEyebrow">09 — Preguntas Frecuentes</p>
-            <h2 data-i18n="faqTitle">Respuestas rápidas<br /><span>antes de empezar.</span></h2>
-          </div>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item glass-card" open>
-            <summary data-i18n="faq1Q">¿Cuánto tardas en entregar?</summary>
-            <p data-i18n="faq1A">Mismo día o máximo 24h para formato corto.</p>
-          </details>
-          <details class="faq-item glass-card">
-            <summary data-i18n="faq2Q">¿Puedo pedir cambios?</summary>
-            <p data-i18n="faq2A">Sí, incluyo revisiones hasta que quede como lo imaginaste.</p>
-          </details>
-          <details class="faq-item glass-card">
-            <summary data-i18n="faq3Q">¿Cómo pago?</summary>
-            <p data-i18n="faq3A">PayPal o USDT (Binance TRC20/BEP20).</p>
-          </details>
-          <details class="faq-item glass-card">
-            <summary data-i18n="faq4Q">¿Trabajas con clientes fuera de Cuba?</summary>
-            <p data-i18n="faq4A">Sí, 100% remoto para España, México y Latam.</p>
-          </details>
-        </div>
-      </section>
-
-      <!-- FILOSOFÍA -->
-      <section class="hunger-section section-wrap section-border reveal" aria-label="Mi filosofía">
-        <p data-i18n="hungerText">
-          Tengo 18 años y hambre de sobra. No empecé con contactos ni con recursos, empecé con ganas.
-          Cada mensaje que envío, cada vídeo que edito y cada “no” que recibo me acercan a lo que quiero
-          construir. No espero la oportunidad perfecta: la busco, la provoco y la trabajo hasta que se
-          convierte en resultado.
-        </p>
-        <strong data-i18n="hungerStrong">El que tiene hambre termina comiendo.</strong>
-      </section>
-
-      <!-- CTA FINAL -->
-      <section class="contact section-wrap reveal" id="contacto">
+      <!-- 9. CONTACT -->
+      <section class="contact section-wrap reveal" id="contact">
         <div class="contact-box">
-          <p class="eyebrow" data-i18n="contactEyebrow">10 — El siguiente paso</p>
-          <h2 data-i18n="contactTitle">¿Listo para convertir visitas<br /><span>en mensajes y citas reales?</span></h2>
+          <p class="eyebrow" data-i18n="contactEyebrow">08 — Contact</p>
+          <h2 data-i18n="contactTitle">Let's Make Things <span>Happen.</span></h2>
           <p class="contact-sub" data-i18n="contactSub">
-            Escríbeme directo por WhatsApp. Cuéntame sobre tu negocio y definimos tu plan semanal, pack o prueba inicial hoy mismo.
+            Ready to save time, stay organized, and delegate daily operations to a reliable remote partner? Message me directly and let's discuss how I can support your business.
           </p>
           <div class="contact-actions">
             <a
               class="button button-primary"
-              href="https://wa.me/17029641509?text=Hola%20Evian%2C%20vi%20tu%20portafolio%20y%20quiero%20empezar%20con%20edici%C3%B3n%20de%20video%20%2F%20community%20management."
+              href="https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20remote%20support%20for%20my%20business."
               target="_blank"
               rel="noopener"
+              data-wa-link="contactPrimary"
             >
-              <span data-i18n="contactUs">WhatsApp +1 (702) 964-1509</span> <span aria-hidden="true">↗</span>
+              <span data-i18n="contactBtnWa">Contact Me on WhatsApp</span> <span aria-hidden="true">↗</span>
             </a>
             <a
               class="button button-glass"
-              href="https://wa.me/5356595366?text=Hola%20Evian%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo."
+              href="https://wa.me/5356595366?text=Hello%20Evian%2C%20I%20would%20like%20to%20discuss%20a%20project%20or%20remote%20collaboration."
               target="_blank"
               rel="noopener"
+              data-wa-link="contactSecondary"
             >
-              <span>WhatsApp +53 56595366</span>
+              <span data-i18n="contactBtnProject">Discuss a Collaboration</span>
             </a>
+            <a class="button button-glass" href="#services" data-i18n="contactBtnServices">
+              Review Services
+            </a>
+          </div>
+          <div class="contact-meta">
+            <span><strong>WhatsApp 1:</strong> <a href="https://wa.me/17029641509" target="_blank" rel="noopener">+1 (702) 964-1509</a></span>
+            <span><strong>WhatsApp 2:</strong> <a href="https://wa.me/5356595366" target="_blank" rel="noopener">+53 56595366</a></span>
+            <span><strong data-i18n="contactLocLabel">Location:</strong> <span data-i18n="locationText">Havana, Cuba</span></span>
           </div>
         </div>
       </section>
@@ -847,7 +1166,7 @@
       <div class="video-modal-content">
         <div class="video-modal-header">
           <h3 id="modalTitle">Reel</h3>
-          <button class="modal-close" type="button" data-close-modal aria-label="Cerrar video">✕</button>
+          <button class="modal-close" type="button" data-close-modal aria-label="Close video">✕</button>
         </div>
         <div class="video-modal-player">
           <video id="modalVideo" controls playsinline></video>
@@ -855,23 +1174,37 @@
       </div>
     </div>
 
+    <!-- LIGHTBOX MODAL FOR WHATSAPP SCREENSHOT -->
+    <div class="image-modal" id="imageModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="imageModalTitle">
+      <div class="video-modal-backdrop" data-close-image-modal></div>
+      <div class="image-modal-content">
+        <div class="video-modal-header">
+          <h3 id="imageModalTitle" data-i18n="proofChatBadge">REAL CONVERSATION · WHATSAPP</h3>
+          <button class="modal-close" type="button" data-close-image-modal aria-label="Close screenshot">✕</button>
+        </div>
+        <img src="Resources/ChatSetting.jpeg" alt="Real WhatsApp appointment setting conversation screenshot" />
+      </div>
+    </div>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
     <a
       class="floating-contact"
-      href="https://wa.me/17029641509?text=Hola%20Evian%2C%20vi%20tu%20portafolio%20y%20quiero%20cotizar%20un%20proyecto."
+      href="https://wa.me/17029641509?text=Hello%20Evian%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk."
       target="_blank"
       rel="noopener"
-      aria-label="Contactar por WhatsApp"
+      data-wa-link="floating"
+      aria-label="Contact on WhatsApp"
     >
       <svg viewBox="0 0 32 32" aria-hidden="true">
         <path d="M16.04 3.2C8.96 3.2 3.2 8.84 3.2 15.77c0 2.22.61 4.38 1.77 6.28L3 29l7.12-1.87a12.96 12.96 0 0 0 5.92 1.44c7.08 0 12.84-5.64 12.84-12.57S23.12 3.2 16.04 3.2Zm7.52 17.93c-.32.9-1.87 1.72-2.59 1.83-.66.1-1.5.14-2.43-.15-.56-.18-1.28-.42-2.21-.82-3.89-1.68-6.43-5.57-6.62-5.83-.19-.26-1.58-2.1-1.58-4.01 0-1.91.99-2.84 1.35-3.23.36-.38.78-.48 1.04-.48h.75c.24.01.57-.09.89.68.32.77 1.09 2.66 1.18 2.85.1.19.16.42.03.68-.13.26-.19.42-.38.65-.19.23-.4.51-.57.68-.19.19-.39.4-.17.78.22.38.98 1.62 2.11 2.62 1.45 1.29 2.67 1.69 3.05 1.88.38.19.61.16.83-.1.22-.26.96-1.12 1.21-1.5.26-.39.51-.32.87-.19.35.13 2.24 1.06 2.62 1.25.38.19.64.29.73.45.1.16.1.92-.22 1.82Z"/>
       </svg>
-      <span data-i18n="floatingContact">WhatsApp</span>
+      <span>WhatsApp</span>
     </a>
 
     <footer class="site-footer section-wrap">
-      <span>© 2026 Evian Fernández Cabrera · Lead It To Me · 🇨🇺 <span data-i18n="footerLocation">La Habana, Cuba</span></span>
-      <span>CapCut Pro Video Editor <b>·</b> Community Manager <b>·</b> Appointment Setter</span>
-      <a href="#inicio" data-i18n="backToTop">Volver arriba ↑</a>
+      <span>© 2026 Evian Fernández Cabrera · Lead It To Me · <span data-i18n="footerLocation">Havana, Cuba</span></span>
+      <span data-i18n="footerRoles">Digital &amp; Business Assistant <b>·</b> Administrative Support <b>·</b> Sales &amp; Client Support <b>·</b> Digital Management</span>
+      <a href="#home" data-i18n="backToTop">Back to top ↑</a>
     </footer>
 
     <script src="script.js"></script>
