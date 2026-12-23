@@ -2,7 +2,7 @@
   "name": "evian-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Portfolio profesional de Evian Fernández Cabrera",
+  "description": "Portfolio profesional de Evian Fernández — Virtual Assistant, Appointment Setting, Social Media y Edición de Video",
   "scripts": {
     "dev": "python -m http.server 5500",
     "start": "python -m http.server 5500"
